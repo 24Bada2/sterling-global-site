@@ -24,7 +24,7 @@ p{margin:0}
 header{position:sticky;top:0;z-index:20;background:rgba(8,11,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:28px;height:68px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}
-.mark{width:26px;height:26px;flex:0 0 26px}
+.mark{width:28px;height:28px;flex:0 0 28px;object-fit:contain;display:block}
 .nav nav{display:flex;gap:24px;margin-left:auto}
 .nav nav a{font-size:.9rem;color:var(--muted)}
 .nav nav a:hover{color:var(--text)}
