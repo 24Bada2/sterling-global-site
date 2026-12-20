@@ -252,3 +252,25 @@ body.sg{background:var(--ink);color:var(--paper);font-family:var(--font)}
   .sg-term .kv .k{font-size:.56rem}
   .sg-h1{font-size:clamp(2rem,10.5vw,2.6rem)}
 }
+
+/* ============ header + fold fixes ============ */
+.sg-nav .cta{margin-left:auto}
+@media (max-width:860px){
+  .sg-nav{justify-content:space-between;height:60px;gap:10px}
+  .sg-nav .cta{margin-left:0}
+  .sg-nav .cta .line{display:none}
+  .sg-hero{padding:28px 0 30px}
+  .sg-hero-grid{gap:26px}
+  .sg-h1{font-size:clamp(2rem,9vw,2.7rem);margin-top:14px}
+  .sg-lede{font-size:.94rem;margin-top:14px;line-height:1.6}
+  .sg-cta{margin-top:20px;gap:10px}
+  .sg-trust{margin-top:22px;gap:8px 16px}
+  .sg-note{margin-top:16px}
+}
+@media (max-width:520px){
+  .sg-trust{display:none}          /* market panel reaches the fold sooner */
+  .sg-note{font-size:.7rem;padding-left:10px}
+  .sg-term .kv{margin-top:12px;padding-top:12px}
+  .sg-term .cap{margin-top:6px}
+  .sg-hero{padding:24px 0 26px}
+}
