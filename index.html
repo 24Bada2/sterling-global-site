@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sterling Global — Multi-asset trading platform</title>
+<meta name="description" content="Sterling Global: a multi-asset trading platform for forex, indices, metals, equities and crypto. Tiered leverage, transparent margin and Bitcoin funding.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23C9A227'/><text x='16' y='23' font-size='18' font-family='Georgia' text-anchor='middle' fill='%2314100A'>S</text></svg>">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C9A227"/><text x="16" y="23" font-size="18" font-family="Georgia" text-anchor="middle" fill="#14100A">S</text></svg>
+      Sterling Global
+    </a>
+    <nav>
+      <a href="#markets">Markets</a>
+      <a href="#accounts">Accounts</a>
+      <a href="#platform">Platform</a>
+      <a href="#transparency">Funding</a>
+    </nav>
+    <a class="btn btn-gold" href="app.html">Open account</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Multi-asset execution</p>
+        <h1>Serious trading tools,<br>without the theatre.</h1>
+        <p class="lede">Forex, indices, metals, equities and crypto on one book. Tiered leverage, transparent margin, and a client area that shows exactly how every number is calculated.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="app.html">Create your account</a>
+          <a class="btn btn-ghost" href="#accounts">Compare accounts</a>
+        </div>
+        <p class="notice">Leveraged products carry a substantial risk of loss. Prices shown are indicative.</p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Execution stack</p>
+        <div style="display:grid;gap:14px;margin-top:16px">
+          <div><div class="muted small">Order types</div><div>Market, with margin pre-check</div></div>
+          <div><div class="muted small">Settlement</div><div>Instant fill at quoted price</div></div>
+          <div><div class="muted small">Leverage</div><div>20x · 50x · 100x by tier</div></div>
+          <div><div class="muted small">Funding</div><div>Bitcoin, credited after review</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" id="markets">
+    <div class="wrap ticker-inner" id="ticker">
+      <div class="tick"><span>Loading market data…</span></div>
+    </div>
+  </div>
+
+  <section id="accounts">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Accounts</p>
+        <h2>Three tiers. One order book.</h2>
+        <p>Leverage and margin differ by tier. Everything else, including the ledger and the audit trail, is identical.</p>
+      </div>
+      <div class="grid3">
+        <div class="card tier">
+          <h3>Standard</h3>
+          <p class="muted small">For a first book</p>
+          <div class="leverage">20x</div>
+          <p class="muted small">Maximum leverage</p>
+          <ul>
+            <li>All nine instruments</li>
+            <li>Instant market execution</li>
+            <li>Bitcoin funding, credited after review</li>
+            <li>Full order history</li>
+          </ul>
+          <a class="btn btn-ghost" href="app.html?tier=standard">Open Standard</a>
+        </div>
+        <div class="card tier" style="border-color:#3A2F14">
+          <h3>Pro</h3>
+          <p class="muted small">For active books</p>
+          <div class="leverage">50x</div>
+          <p class="muted small">Maximum leverage</p>
+          <ul>
+            <li>Everything in Standard</li>
+            <li>Higher margin efficiency</li>
+            <li>Multiple accounts per client</li>
+            <li>Position-level breakdown</li>
+          </ul>
+          <a class="btn btn-gold" href="app.html?tier=pro">Open Pro</a>
+        </div>
+        <div class="card tier">
+          <h3>Institutional</h3>
+          <p class="muted small">For desks</p>
+          <div class="leverage">100x</div>
+          <p class="muted small">Maximum leverage</p>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Highest margin efficiency</li>
+            <li>Admin reporting endpoints</li>
+            <li>Audit trail on every action</li>
+          </ul>
+          <a class="btn btn-ghost" href="app.html?tier=institutional">Open Institutional</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platform" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Platform</p>
+        <h2>Built like a ledger, not a landing page.</h2>
+      </div>
+      <div class="grid3">
+        <div class="feat"><h3>Positions you can audit</h3><p>Every position is recomputed from filled orders. Nothing is stored twice, so the screen cannot drift from the history.</p></div>
+        <div class="feat"><h3>Margin checked before fill</h3><p>An order is rejected with the exact shortfall rather than silently failing or going negative.</p></div>
+        <div class="feat"><h3>Session security</h3><p>Passwords are hashed with scrypt. Sessions are server-side, httpOnly, and expire in seven days.</p></div>
+        <div class="feat"><h3>Consistent pricing</h3><p>The same instrument in the same minute returns the same price to the API and the screen, so a fill always matches the quote you were shown.</p></div>
+        <div class="feat"><h3>Role separation</h3><p>Client and admin are separate roles. Admin endpoints reject clients with a 403, not a hidden button.</p></div>
+        <div class="feat"><h3>Deposits you can trace</h3><p>Every deposit is tied to a client, an account and a transaction receipt, and credited only after our desk verifies it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">How it works</p><h2>Open an account in three steps.</h2></div>
+      <div class="steps">
+        <div class="step"><h3>Register</h3><p class="muted small">Email, name, country, and a password of at least ten characters.</p></div>
+        <div class="step"><h3>Open a tier</h3><p class="muted small">Choose Standard, Pro or Institutional. You can hold more than one.</p></div>
+        <div class="step"><h3>Fund your account</h3><p class="muted small">Send Bitcoin to your deposit address, upload the receipt, and your balance is credited once verified.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transparency">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Funding</p><h2>Deposits, plainly.</h2><p>One Bitcoin address, a unique amount per deposit, and a person who checks it.</p></div>
+      <div class="split">
+        <div class="real">
+          <h3 style="font-size:1rem">How a deposit is credited</h3>
+          <ul>
+            <li>Open a deposit and you are given the exact amount to send</li>
+            <li>Send that amount in Bitcoin to the address shown</li>
+            <li>Upload a screenshot or PDF of the transaction and verify</li>
+            <li>Our desk checks it and your balance is credited</li>
+          </ul>
+        </div>
+        <div class="sim">
+          <h3 style="font-size:1rem">Before you send</h3>
+          <ul>
+            <li>Send the exact amount, or the deposit may not match your account</li>
+            <li>Bitcoin transfers cannot be reversed once confirmed</li>
+            <li>Verification is manual and can take up to 24 hours</li>
+            <li>Deposits are credited in USD at the rate on the day of review</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px">Sterling Global</div>
+        <p class="small">Multi-asset trading platform.</p>
+      </div>
+      <div class="small">
+        <div style="color:var(--text);margin-bottom:8px">Platform</div>
+        <div><a href="app.html">Client area</a></div>
+        <div><a href="#accounts">Account tiers</a></div>
+        <div><a href="#transparency">Funding</a></div>
+      </div>
+    </div>
+    <p class="tiny">Trading leveraged products carries a substantial risk of loss and is not suitable for every investor. Prices shown are indicative and may differ from the price at which an order is filled. Nothing on this site is investment advice or a personal recommendation.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script>
+(async function ticker(){
+  const el = document.getElementById('ticker');
+  try {
+    const r = await fetch((window.SG_API_BASE || '') + '/api/market');
+    if (!r.ok) throw new Error('feed');
+    const { instruments } = await r.json();
+    el.innerHTML = instruments.map(i => {
+      const price = (i.priceCents/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+      const dir = i.changePct >= 0 ? 'up' : 'down';
+      const sign = i.changePct >= 0 ? '+' : '';
+      return `<div class="tick"><b>${i.symbol}</b><span>${price}</span><span class="${dir}">${sign}${i.changePct}%</span></div>`;
+    }).join('') + '';
+  } catch {
+    el.innerHTML = '<div class="tick"><span>Market feed unavailable. The API is not running.</span></div>';
+  }
+})();
+</script>
+</body>
+</html>

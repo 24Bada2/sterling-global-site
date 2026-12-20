@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Client area — Sterling Global</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23C9A227'/><text x='16' y='23' font-size='18' font-family='Georgia' text-anchor='middle' fill='%2314100A'>S</text></svg>">
+</head>
+<body class="app-shell">
+
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="/">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C9A227"/><text x="16" y="23" font-size="18" font-family="Georgia" text-anchor="middle" fill="#14100A">S</text></svg>
+      Sterling Global
+    </a>
+    <div class="who" id="who" hidden>
+      <span id="who-email"></span>
+      <button class="btn btn-ghost" id="signout" type="button" style="padding:8px 14px">Sign out</button>
+    </div>
+  </div>
+</header>
+
+
+<!-- signed out -->
+<div class="auth-wrap" id="auth-view">
+  <div class="auth-card">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-register" aria-selected="true" type="button">Create account</button>
+      <button role="tab" id="tab-login" aria-selected="false" type="button">Sign in</button>
+    </div>
+
+    <form id="form-register" novalidate>
+      <label for="r-email">Email</label>
+      <input id="r-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+      <label for="r-name">Full name</label>
+      <input id="r-name" name="fullName" autocomplete="name" required placeholder="Ada Obi">
+      <label for="r-country">Country</label>
+      <select id="r-country" name="country" required>
+        <option value="">Select a country</option>
+        <option value="NG">Nigeria</option>
+        <option value="GH">Ghana</option>
+        <option value="KE">Kenya</option>
+        <option value="ZA">South Africa</option>
+        <option value="GB">United Kingdom</option>
+        <option value="US">United States</option>
+        <option value="CA">Canada</option>
+        <option value="AE">United Arab Emirates</option>
+        <option value="IN">India</option>
+        <option value="OTHER">Other</option>
+      </select>
+      <label for="r-password">Password</label>
+      <input id="r-password" name="password" type="password" autocomplete="new-password" required minlength="10" placeholder="At least 10 characters">
+      <div class="row-actions"><button class="btn btn-gold" type="submit" id="r-submit" style="width:100%">Create account</button></div>
+      <div class="form-msg" id="r-msg" role="alert"></div>
+    </form>
+
+    <form id="form-login" class="hide" novalidate>
+      <label for="l-email">Email</label>
+      <input id="l-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+      <label for="l-password">Password</label>
+      <input id="l-password" name="password" type="password" autocomplete="current-password" required>
+      <div class="row-actions"><button class="btn btn-gold" type="submit" id="l-submit" style="width:100%">Sign in</button></div>
+      <div class="form-msg" id="l-msg" role="alert"></div>
+    </form>
+  </div>
+</div>
+
+<!-- signed in -->
+<main class="dash wrap hide" id="dash-view">
+  <div class="dash-head">
+    <div class="grow">
+      <div class="acct-line">
+        <span class="num" id="acct-number">No account yet</span>
+        <span class="pill" id="acct-tier" hidden></span>
+      </div>
+      <p class="muted small" id="acct-sub">Open an account to begin.</p>
+    </div>
+    <select id="acct-select" style="max-width:220px" aria-label="Select account"></select>
+    <select id="tier-select" style="max-width:170px" aria-label="Account tier">
+      <option value="standard">Standard 20x</option>
+      <option value="pro">Pro 50x</option>
+      <option value="institutional">Institutional 100x</option>
+    </select>
+    <button class="btn btn-ghost" id="open-account" type="button">Open account</button>
+  </div>
+
+  <div class="stats" id="stats">
+    <div class="stat"><div class="k">Balance</div><div class="v" id="s-balance">—</div></div>
+    <div class="stat"><div class="k">Equity</div><div class="v" id="s-equity">—</div></div>
+    <div class="stat"><div class="k">Free margin</div><div class="v" id="s-free">—</div></div>
+    <div class="stat"><div class="k">Open P&amp;L</div><div class="v" id="s-pnl">—</div></div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <div class="panel" style="margin-bottom:18px">
+        <h3>Open positions</h3>
+        <div id="positions"><div class="loading">Loading positions…</div></div>
+      </div>
+      <div class="panel">
+        <h3>Order history</h3>
+        <div id="orders"><div class="loading">Loading orders…</div></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Order ticket</h3>
+      <div class="body ticket">
+        <label for="o-symbol">Instrument</label>
+        <select id="o-symbol"></select>
+        <label for="o-qty">Quantity</label>
+        <input id="o-qty" type="number" min="0.000001" step="0.000001" value="1">
+        <div class="side-toggle" role="group" aria-label="Side">
+          <button type="button" data-side="buy" aria-pressed="true">Buy</button>
+          <button type="button" data-side="sell" aria-pressed="false">Sell</button>
+        </div>
+        <div class="row-actions">
+          <button class="btn btn-gold" id="place" type="button" style="width:100%">Place market order</button>
+        </div>
+        <div class="form-msg" id="o-msg" role="alert"></div>
+        <p class="tiny muted" style="margin-top:14px">Fills at the quoted price. Margin is checked before the order is accepted.</p>
+      </div>
+    </div>
+
+    <div class="panel" id="deposit-panel" style="margin-top:18px">
+      <h3>Deposit · Bitcoin</h3>
+      <div class="body">
+        <div id="dep-empty">
+          <p class="small muted">Each deposit gets its own amount so it can be matched to your account.</p>
+          <div class="row-actions"><button class="btn btn-gold" id="new-deposit" type="button" style="width:100%">Get deposit address</button></div>
+        </div>
+        <div id="dep-active" class="hide">
+          <div class="qr" id="dep-qr"></div>
+          <div class="dep-amt" id="dep-sats">—</div>
+          <div class="dep-usd" id="dep-usd">—</div>
+          <div class="addr" id="dep-address">—</div>
+          <div class="row-actions" style="margin-top:0">
+            <button class="btn btn-ghost" id="copy-addr" type="button" style="width:100%">Copy address</button>
+          </div>
+          <div class="badge" id="dep-status">Awaiting payment</div>
+
+          <div id="dep-verify" style="margin-top:16px">
+            <label for="dep-receipt">Transaction receipt</label>
+            <input id="dep-receipt" type="file" accept="image/png,image/jpeg,image/webp,application/pdf">
+            <label for="dep-txid">Transaction ID <span class="muted">(optional)</span></label>
+            <input id="dep-txid" type="text" placeholder="64 characters" autocomplete="off">
+            <div class="row-actions"><button class="btn btn-gold" id="verify-pay" type="button" style="width:100%">Verify payment</button></div>
+            <div class="form-msg" id="dep-msg" role="alert"></div>
+            <p class="tiny muted" style="margin-top:12px">Send the exact amount to the address above, then attach a screenshot or PDF of the transfer. Your balance is credited once our desk confirms it.</p>
+          </div>
+          <div id="dep-reviewed" class="hide"></div>
+        </div>
+        <div id="dep-history" style="margin-top:14px"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="vendor/qrcode.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

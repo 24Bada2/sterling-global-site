@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operations — Sterling Global</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-shell">
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="/">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C9A227"/><text x="16" y="23" font-size="18" font-family="Georgia" text-anchor="middle" fill="#14100A">S</text></svg>
+      Sterling Global <span class="pill" style="margin-left:8px">Operations</span>
+    </a>
+    <div class="who" id="who" hidden>
+      <span id="who-email"></span>
+      <button class="btn btn-ghost" id="signout" type="button" style="padding:8px 14px">Sign out</button>
+    </div>
+  </div>
+</header>
+
+<div class="auth-wrap" id="auth-view">
+  <div class="auth-card">
+    <h2 style="font-size:1.25rem;margin-bottom:6px">Operations sign in</h2>
+    <p class="small muted">Deposit review for authorised staff.</p>
+    <form id="form-login" novalidate>
+      <label for="l-email">Email</label>
+      <input id="l-email" type="email" autocomplete="email" required>
+      <label for="l-password">Password</label>
+      <input id="l-password" type="password" autocomplete="current-password" required>
+      <div class="row-actions"><button class="btn btn-gold" type="submit" id="l-submit" style="width:100%">Sign in</button></div>
+      <div class="form-msg" id="l-msg" role="alert"></div>
+    </form>
+  </div>
+</div>
+
+<main class="dash wrap hide" id="queue-view">
+  <div class="dash-head">
+    <div class="grow">
+      <h2 style="font-size:1.5rem">Deposit review</h2>
+      <p class="muted small" id="queue-sub">Loading queue…</p>
+    </div>
+    <select id="status-filter" aria-label="Filter">
+      <option value="submitted">Awaiting review</option>
+      <option value="pending">No receipt yet</option>
+      <option value="confirmed">Approved</option>
+      <option value="rejected">Rejected</option>
+      <option value="all">All</option>
+    </select>
+    <button class="btn btn-ghost" id="refresh" type="button">Refresh</button>
+  </div>
+
+  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
+    <div class="stat"><div class="k">Awaiting review</div><div class="v" id="c-review">—</div></div>
+    <div class="stat"><div class="k">Clients</div><div class="v" id="c-users">—</div></div>
+    <div class="stat"><div class="k">Accounts</div><div class="v" id="c-accounts">—</div></div>
+    <div class="stat"><div class="k">Orders</div><div class="v" id="c-orders">—</div></div>
+  </div>
+
+  <div class="panel">
+    <h3>Deposits</h3>
+    <div id="queue"><div class="loading">Loading…</div></div>
+  </div>
+</main>
+
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
