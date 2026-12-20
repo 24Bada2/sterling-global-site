@@ -4,190 +4,200 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sterling Global — Multi-asset trading platform</title>
-<meta name="description" content="Sterling Global: a multi-asset trading platform for forex, indices, metals, equities and crypto. Tiered leverage, transparent margin and Bitcoin funding.">
+<meta name="description" content="Sterling Global: forex, indices, metals, equities and crypto on one book. Tiered leverage, margin checked before every fill, Bitcoin funding credited after review.">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="landing.css">
 <link rel="icon" href="assets/logo-64.png">
 <style>@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}</style>
 </head>
-<body>
-<header id="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <img class="mark" src="assets/logo.png" alt="Sterling Global" width="28" height="28">
-      Sterling Global
-    </a>
+<body class="sg">
+
+<header class="sg-head" id="sg-head">
+  <div class="sg-shell sg-nav">
+    <a class="sg-brand" href="/"><img src="assets/logo.png" alt="Sterling Global" width="30" height="30"> Sterling Global</a>
     <nav>
       <a href="#markets">Markets</a>
       <a href="#accounts">Accounts</a>
       <a href="#platform">Platform</a>
       <a href="#funding">Funding</a>
     </nav>
-    <a class="btn btn-gold" href="app.html">Open account</a>
+    <div class="cta">
+      <a class="sg-btn line" href="app.html">Sign in</a>
+      <a class="sg-btn gold" href="app.html">Open account</a>
+    </div>
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="orb orb-a"></div>
-    <div class="orb orb-b"></div>
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Multi-asset execution</p>
-        <h1>Serious trading tools,<br>without the theatre.</h1>
-        <p class="lede">Forex, indices, metals, equities and crypto on one book. Tiered leverage, margin checked before every fill, and a client area that shows exactly how each number is calculated.</p>
-        <div class="hero-cta">
-          <a class="btn btn-gold" href="app.html">Create your account</a>
-          <a class="btn btn-ghost" href="#accounts">Compare accounts</a>
+  <section class="sg-hero">
+    <div class="sg-shell sg-hero-grid">
+      <div class="sg-hero-copy">
+        <span class="sg-chip"><span class="sg-live"></span> Multi-asset · <b>Bitcoin funding</b></span>
+        <h1 class="sg-h1">Every market.<br>One <em>account</em>.</h1>
+        <p class="sg-lede">Forex, indices, metals, equities and crypto on a single book. Tiered leverage up to 100x, margin verified before every fill, and a client area that shows you exactly how each figure is calculated.</p>
+        <div class="sg-cta">
+          <a class="sg-btn gold" href="app.html">Create your account</a>
+          <a class="sg-btn line" href="#accounts">Compare tiers</a>
         </div>
-        <p class="notice">Leveraged products carry a substantial risk of loss. Prices shown are indicative.</p>
+        <div class="sg-trust">
+          <span><i></i> Nine instruments</span>
+          <span><i></i> Instant market fills</span>
+          <span><i></i> Manual deposit review</span>
+        </div>
+        <p class="sg-note">Leveraged products carry a substantial risk of loss. Prices shown are indicative and may differ from the price at which an order is filled.</p>
       </div>
 
-      <div class="hero-panel reveal">
-        <div class="top">
+      <div class="sg-term" aria-label="Market snapshot">
+        <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="lbl">Market snapshot</span></div>
+        <div class="row">
           <div>
             <div class="sym">BTCUSD</div>
-            <div class="px" id="hero-price">—</div>
+            <div class="px" id="term-price">—</div>
           </div>
-          <div style="text-align:right">
-            <div class="chg" id="hero-change">—</div>
-            <div class="cap" style="margin:0">24h indicative</div>
-          </div>
+          <div class="chg" id="term-chg">—</div>
         </div>
-        <svg viewBox="0 0 560 200" role="img" aria-label="Illustrative equity curve">
+        <svg viewBox="0 0 540 190" role="img" aria-label="Illustrative price path">
           <defs>
-            <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#2ED3B7" stop-opacity=".28"/>
-              <stop offset="100%" stop-color="#2ED3B7" stop-opacity="0"/>
+            <linearGradient id="gfill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#39D9BE" stop-opacity=".22"/>
+              <stop offset="100%" stop-color="#39D9BE" stop-opacity="0"/>
             </linearGradient>
           </defs>
-          <g stroke="#1E2A36" stroke-width="1">
-            <line x1="0" y1="50" x2="560" y2="50"/><line x1="0" y1="100" x2="560" y2="100"/><line x1="0" y1="150" x2="560" y2="150"/>
+          <g stroke="#1B2530" stroke-width="1">
+            <line x1="0" y1="48" x2="540" y2="48"/><line x1="0" y1="96" x2="540" y2="96"/><line x1="0" y1="144" x2="540" y2="144"/>
           </g>
-          <path class="chart-area" fill="url(#area)" d="M0,150 C40,140 60,120 90,126 C120,132 140,100 170,104 C200,108 220,80 250,86 C280,92 300,60 330,66 C360,72 380,44 410,50 C440,56 470,30 500,34 L560,22 L560,200 L0,200 Z"/>
-          <path class="chart-line" fill="none" stroke="#2ED3B7" stroke-width="2.5" stroke-linecap="round"
-                d="M0,150 C40,140 60,120 90,126 C120,132 140,100 170,104 C200,108 220,80 250,86 C280,92 300,60 330,66 C360,72 380,44 410,50 C440,56 470,30 500,34 L560,22"/>
-          <circle cx="560" cy="22" r="4" fill="#2ED3B7"/>
+          <path fill="url(#gfill)" d="M0,150 L30,142 L60,146 L90,128 L120,134 L150,112 L180,120 L210,98 L240,106 L270,84 L300,92 L330,70 L360,78 L390,56 L420,64 L450,44 L480,52 L510,34 L540,26 L540,190 L0,190 Z"/>
+          <path class="sg-spark-line" fill="none" stroke="#39D9BE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                d="M0,150 L30,142 L60,146 L90,128 L120,134 L150,112 L180,120 L210,98 L240,106 L270,84 L300,92 L330,70 L360,78 L390,56 L420,64 L450,44 L480,52 L510,34 L540,26"/>
+          <circle cx="540" cy="26" r="4" fill="#39D9BE"/>
         </svg>
-        <div class="cap">Illustrative equity curve, not a performance record.</div>
-        <div class="mini">
+        <div class="cap">Illustrative path, not a performance record.</div>
+        <div class="kv">
           <div><div class="k">Leverage</div><div class="v">20–100x</div></div>
-          <div><div class="k">Fill</div><div class="v">Instant</div></div>
-          <div><div class="k">Funding</div><div class="v">Bitcoin</div></div>
+          <div><div class="k">Min deposit</div><div class="v">50k sats</div></div>
+          <div><div class="k">Review</div><div class="v">24h</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="ticker" id="markets">
-    <div class="wrap ticker-inner" id="ticker">
-      <div class="tick"><span>Loading market data…</span></div>
-    </div>
+  <div class="sg-tape" id="markets">
+    <div class="rail" id="tape"><div class="cell"><span class="p">Loading market data…</span></div></div>
   </div>
 
-  <section class="metrics">
-    <div class="wrap">
-      <div class="metric reveal"><div class="n" data-count="9">0</div><div class="l">Instruments</div></div>
-      <div class="metric reveal d1"><div class="n" data-count="3">0</div><div class="l">Account tiers</div></div>
-      <div class="metric reveal d2"><div class="n" data-count="2">0</div><div class="l">Confirmations</div></div>
-      <div class="metric reveal d3"><div class="n" data-count="24" data-suffix="h">0</div><div class="l">Review window</div></div>
+  <section class="sg-sec" id="board-sec">
+    <div class="sg-shell">
+      <div class="sg-sechead rv">
+        <p class="sg-eyebrow">Markets</p>
+        <h2 class="sg-h2">Nine instruments, one order ticket.</h2>
+        <p>Indicative prices from the platform feed. Margin is checked against your free balance before an order is accepted.</p>
+      </div>
+      <div class="sg-board" id="board">
+        <div class="sg-inst"><div class="top"><span class="s">—</span></div><div class="p">Loading…</div></div>
+      </div>
     </div>
   </section>
 
-  <section id="accounts">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Accounts</p>
-        <h2>Three tiers. One order book.</h2>
-        <p>Leverage and margin differ by tier. Everything else, including the ledger and the audit trail, is identical.</p>
+  <div class="sg-metrics">
+    <div class="m rv"><div class="n" data-count="9">0</div><div class="l">Instruments</div></div>
+    <div class="m rv d1"><div class="n" data-count="100" data-suffix="x">0</div><div class="l">Max leverage</div></div>
+    <div class="m rv d2"><div class="n" data-count="2">0</div><div class="l">Confirmations</div></div>
+    <div class="m rv d3"><div class="n" data-count="24" data-suffix="h">0</div><div class="l">Review window</div></div>
+  </div>
+
+  <section class="sg-sec" id="accounts">
+    <div class="sg-shell">
+      <div class="sg-sechead rv">
+        <p class="sg-eyebrow">Accounts</p>
+        <h2 class="sg-h2">Three tiers. One order book.</h2>
+        <p>Leverage and margin efficiency differ by tier. Everything else, including the ledger and the audit trail, is identical.</p>
       </div>
-      <div class="grid3">
-        <div class="card tier tier-card reveal">
+      <div class="sg-tiers">
+        <div class="sg-tier rv">
           <h3>Standard</h3>
-          <p class="muted small">For a first book</p>
-          <div class="leverage">20x</div>
-          <p class="muted small">Maximum leverage</p>
+          <div class="lev">20x</div>
+          <div class="levsub">Maximum leverage</div>
           <ul>
             <li>All nine instruments</li>
             <li>Instant market execution</li>
-            <li>Bitcoin funding, credited after review</li>
+            <li>Bitcoin funding after review</li>
             <li>Full order history</li>
           </ul>
-          <a class="btn btn-ghost" href="app.html?tier=standard">Open Standard</a>
+          <a class="sg-btn line wide" href="app.html?tier=standard">Open Standard</a>
         </div>
-        <div class="card tier tier-card featured reveal d1">
-          <span class="flag">Most opened</span>
+        <div class="sg-tier hot rv d1">
+          <span class="tag">Most opened</span>
           <h3>Pro</h3>
-          <p class="muted small">For active books</p>
-          <div class="leverage">50x</div>
-          <p class="muted small">Maximum leverage</p>
+          <div class="lev">50x</div>
+          <div class="levsub">Maximum leverage</div>
           <ul>
             <li>Everything in Standard</li>
             <li>Higher margin efficiency</li>
             <li>Multiple accounts per client</li>
             <li>Position-level breakdown</li>
           </ul>
-          <a class="btn btn-gold" href="app.html?tier=pro">Open Pro</a>
+          <a class="sg-btn gold wide" href="app.html?tier=pro">Open Pro</a>
         </div>
-        <div class="card tier tier-card reveal d2">
+        <div class="sg-tier rv d2">
           <h3>Institutional</h3>
-          <p class="muted small">For desks</p>
-          <div class="leverage">100x</div>
-          <p class="muted small">Maximum leverage</p>
+          <div class="lev">100x</div>
+          <div class="levsub">Maximum leverage</div>
           <ul>
             <li>Everything in Pro</li>
             <li>Highest margin efficiency</li>
             <li>Operations reporting</li>
             <li>Audit trail on every action</li>
           </ul>
-          <a class="btn btn-ghost" href="app.html?tier=institutional">Open Institutional</a>
+          <a class="sg-btn line wide" href="app.html?tier=institutional">Open Institutional</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="platform" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Platform</p>
-        <h2>Built like a ledger, not a landing page.</h2>
+  <section class="sg-sec tint" id="platform">
+    <div class="sg-shell">
+      <div class="sg-sechead rv">
+        <p class="sg-eyebrow">Platform</p>
+        <h2 class="sg-h2">Built like a ledger, not a landing page.</h2>
       </div>
-      <div class="grid3" style="gap:16px">
-        <div class="feature reveal"><span class="dot"></span><h3>Positions you can audit</h3><p>Every position is recomputed from filled orders. Nothing is stored twice, so the screen cannot drift from the history.</p></div>
-        <div class="feature reveal d1"><span class="dot"></span><h3>Margin checked before fill</h3><p>An order is rejected with the exact shortfall rather than silently failing or going negative.</p></div>
-        <div class="feature reveal d2"><span class="dot"></span><h3>Session security</h3><p>Passwords are hashed with scrypt. Sessions are server-side, httpOnly, and expire in seven days.</p></div>
-        <div class="feature reveal"><span class="dot"></span><h3>Consistent pricing</h3><p>The same instrument in the same minute returns the same price to the API and the screen, so a fill always matches the quote you were shown.</p></div>
-        <div class="feature reveal d1"><span class="dot"></span><h3>Role separation</h3><p>Client and operations are separate roles. Admin endpoints reject clients with a 403, not a hidden button.</p></div>
-        <div class="feature reveal d2"><span class="dot"></span><h3>Deposits you can trace</h3><p>Every deposit is tied to a client, an account and a transaction receipt, and credited only after review.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="sec-head reveal"><p class="eyebrow">How it works</p><h2>Open an account in three steps.</h2></div>
-      <div class="steps">
-        <div class="step-card reveal"><h3>Register</h3><p class="muted small">Email, name, country, and a password of at least ten characters.</p></div>
-        <div class="step-card reveal d1"><h3>Open a tier</h3><p class="muted small">Choose Standard, Pro or Institutional. You can hold more than one.</p></div>
-        <div class="step-card reveal d2"><h3>Fund your account</h3><p class="muted small">Send Bitcoin to your deposit address, upload the receipt, and your balance is credited once verified.</p></div>
+      <div class="sg-feats">
+        <div class="sg-feat rv"><div class="num">01</div><h3>Positions you can audit</h3><p>Every position is recomputed from filled orders. Nothing is stored twice, so the screen cannot drift from the history.</p></div>
+        <div class="sg-feat rv d1"><div class="num">02</div><h3>Margin checked before fill</h3><p>An order is rejected with the exact shortfall rather than silently failing or pushing the account negative.</p></div>
+        <div class="sg-feat rv d2"><div class="num">03</div><h3>Session security</h3><p>Passwords are hashed with scrypt. Sessions live server-side, are httpOnly, and expire after seven days.</p></div>
+        <div class="sg-feat rv d3"><div class="num">04</div><h3>Consistent pricing</h3><p>The same instrument in the same minute returns the same price to the API and the screen, so a fill matches the quote you saw.</p></div>
+        <div class="sg-feat rv d4"><div class="num">05</div><h3>Role separation</h3><p>Client and operations are separate roles. Admin endpoints reject clients with a 403, not a hidden button.</p></div>
+        <div class="sg-feat rv d5"><div class="num">06</div><h3>Deposits you can trace</h3><p>Every deposit is tied to a client, an account and a receipt, and credited only after a person reviews it.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="funding">
-    <div class="wrap">
-      <div class="sec-head reveal"><p class="eyebrow">Funding</p><h2>Deposits, plainly.</h2><p>One Bitcoin address, a unique amount per deposit, and a person who checks it.</p></div>
-      <div class="split">
-        <div class="real reveal">
-          <h3 style="font-size:1rem">How a deposit is credited</h3>
+  <section class="sg-sec">
+    <div class="sg-shell">
+      <div class="sg-sechead rv"><p class="sg-eyebrow">How it works</p><h2 class="sg-h2">From sign-up to first order.</h2></div>
+      <div class="sg-steps">
+        <div class="sg-step rv"><div class="i">01</div><h3>Register</h3><p>Email, name, country, and a password of at least ten characters.</p></div>
+        <div class="sg-step rv d1"><div class="i">02</div><h3>Open a tier</h3><p>Standard, Pro or Institutional. You can hold more than one account.</p></div>
+        <div class="sg-step rv d2"><div class="i">03</div><h3>Fund it</h3><p>Send the exact Bitcoin amount shown, then upload the transaction receipt.</p></div>
+        <div class="sg-step rv d3"><div class="i">04</div><h3>Trade</h3><p>Once the desk confirms the payment, your balance is credited and the ticket is live.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sg-sec tint" id="funding">
+    <div class="sg-shell">
+      <div class="sg-sechead rv"><p class="sg-eyebrow">Funding</p><h2 class="sg-h2">Deposits, plainly.</h2><p>One Bitcoin address, a unique amount per deposit, and a person who checks it before anything is credited.</p></div>
+      <div class="sg-fund">
+        <div class="sg-card do rv">
+          <h3>How a deposit is credited</h3>
           <ul>
             <li>Open a deposit and you are given the exact amount to send</li>
             <li>Send that amount in Bitcoin to the address shown</li>
             <li>Upload a screenshot or PDF of the transaction and verify</li>
-            <li>Our desk checks it and your balance is credited</li>
+            <li>The desk checks it, then your balance is credited</li>
           </ul>
         </div>
-        <div class="sim reveal d1">
-          <h3 style="font-size:1rem">Before you send</h3>
+        <div class="sg-card warn rv d1">
+          <h3>Before you send</h3>
           <ul>
             <li>Send the exact amount, or the deposit may not match your account</li>
             <li>Bitcoin transfers cannot be reversed once confirmed</li>
@@ -199,33 +209,33 @@
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="cta-band reveal">
-        <p class="eyebrow">Ready when you are</p>
-        <h2>Open an account and place your first order.</h2>
-        <p>Registration takes a minute. No deposit is needed to look around the platform.</p>
-        <a class="btn btn-gold" href="app.html">Create your account</a>
+  <section class="sg-sec">
+    <div class="sg-shell">
+      <div class="sg-ctaband rv">
+        <p class="sg-eyebrow">Ready when you are</p>
+        <h2 class="sg-h2">Open an account and place your first order.</h2>
+        <p>Registration takes about a minute. You can look around the platform before funding anything.</p>
+        <a class="sg-btn gold" href="app.html">Create your account</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
+<footer class="sg-foot">
+  <div class="sg-shell">
+    <div class="grid">
       <div>
-        <div class="brand" style="margin-bottom:10px"><img class="mark" src="assets/logo.png" alt="" width="28" height="28"> Sterling Global</div>
-        <p class="small">Multi-asset trading platform.</p>
+        <div class="sg-brand" style="margin-bottom:10px"><img src="assets/logo.png" alt="" width="30" height="30"> Sterling Global</div>
+        <p style="font-size:.85rem">Multi-asset trading platform.</p>
       </div>
-      <div class="small">
-        <div style="color:var(--text);margin-bottom:8px">Platform</div>
+      <div style="font-size:.85rem">
+        <div style="color:var(--paper);margin-bottom:9px;font-weight:600">Platform</div>
         <div><a href="app.html">Client area</a></div>
         <div><a href="#accounts">Account tiers</a></div>
         <div><a href="#funding">Funding</a></div>
       </div>
     </div>
-    <p class="tiny">Trading leveraged products carries a substantial risk of loss and is not suitable for every investor. Prices shown are indicative and may differ from the price at which an order is filled. Nothing on this site is investment advice or a personal recommendation.</p>
+    <p class="legal">Trading leveraged products carries a substantial risk of loss and is not suitable for every investor. Prices shown are indicative and may differ from the price at which an order is filled. Nothing on this site is investment advice or a personal recommendation.</p>
   </div>
 </footer>
 
@@ -235,58 +245,45 @@
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var API = String(window.SG_API_BASE || '').replace(/\/$/, '');
+  var $ = function (id) { return document.getElementById(id); };
 
-  /* header shadow on scroll */
-  var header = document.getElementById('site-header');
-  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  var head = $('sg-head');
+  var stick = function () { head.classList.toggle('stuck', window.scrollY > 6); };
+  window.addEventListener('scroll', stick, { passive: true });
+  stick();
 
-  /* reveal on scroll */
-  var items = document.querySelectorAll('.reveal');
+  var rvs = document.querySelectorAll('.rv');
   if (reduce || !('IntersectionObserver' in window)) {
-    items.forEach(function (el) { el.classList.add('in'); });
+    rvs.forEach(function (el) { el.classList.add('in'); });
   } else {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
-    items.forEach(function (el) { io.observe(el); });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    rvs.forEach(function (el) { io.observe(el); });
   }
 
-  /* count up */
   function countUp(el) {
     var target = Number(el.dataset.count || 0);
     var suffix = el.dataset.suffix || '';
     if (reduce || !target) { el.textContent = target + suffix; return; }
-    var start = performance.now();
-    var dur = 1200;
-    function step(now) {
-      var p = Math.min(1, (now - start) / dur);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased) + suffix;
+    var t0 = performance.now();
+    (function step(now) {
+      var p = Math.min(1, (now - t0) / 1100);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
       if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
+    })(t0);
   }
-  var counters = document.querySelectorAll('[data-count]');
+  var nums = document.querySelectorAll('[data-count]');
   if ('IntersectionObserver' in window) {
     var co = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { countUp(e.target); co.unobserve(e.target); }
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(function (el) { co.observe(el); });
-  } else {
-    counters.forEach(countUp);
-  }
+      entries.forEach(function (e) { if (e.isIntersecting) { countUp(e.target); co.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    nums.forEach(function (el) { co.observe(el); });
+  } else { nums.forEach(countUp); }
 
-  /* market ticker */
-  var ticker = document.getElementById('ticker');
-  var price = document.getElementById('hero-price');
-  var change = document.getElementById('hero-change');
-  var fmt = function (c) {
+  var money = function (c) {
     return (c / 100).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   };
 
@@ -294,24 +291,53 @@
     .then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); })
     .then(function (data) {
       var list = data.instruments || [];
+
       var btc = list.filter(function (i) { return i.symbol === 'BTCUSD'; })[0];
       if (btc) {
-        price.textContent = '$' + fmt(btc.priceCents);
-        change.textContent = (btc.changePct >= 0 ? '+' : '') + btc.changePct + '%';
-        change.className = 'chg ' + (btc.changePct >= 0 ? 'up' : 'down');
+        $('term-price').textContent = '$' + money(btc.priceCents);
+        var chg = $('term-chg');
+        chg.textContent = (btc.changePct >= 0 ? '+' : '') + btc.changePct + '%';
+        chg.className = 'chg' + (btc.changePct < 0 ? ' dn' : '');
       }
+
       var cell = function (i) {
-        var dir = i.changePct >= 0 ? 'up' : 'down';
-        var sign = i.changePct >= 0 ? '+' : '';
-        return '<div class="tick"><b>' + i.symbol + '</b><span>' + fmt(i.priceCents) + '</span><span class="' + dir + '">' + sign + i.changePct + '%</span></div>';
+        var up = i.changePct >= 0;
+        return '<div class="cell"><b>' + i.symbol + '</b><span class="p">' + money(i.priceCents) + '</span>' +
+               '<span class="' + (up ? 'up' : 'dn') + '">' + (up ? '+' : '') + i.changePct + '%</span></div>';
       };
       var row = list.map(cell).join('');
-      ticker.innerHTML = row + row; /* duplicated for a seamless loop */
+      $('tape').innerHTML = row + row;
+
+      var spark = function (up) {
+        var pts = up ? '0,18 8,15 16,16 24,11 32,13 40,8 48,10 56,5 64,7 72,3' : '0,4 8,7 16,6 24,11 32,9 40,14 48,12 56,16 64,15 72,18';
+        return '<svg class="spark" width="72" height="20" viewBox="0 0 72 20" aria-hidden="true"><polyline fill="none" stroke="' +
+               (up ? '#39D9BE' : '#F2555A') + '" stroke-width="1.5" points="' + pts + '"/></svg>';
+      };
+
+      $('board').innerHTML = list.map(function (i, n) {
+        var up = i.changePct >= 0;
+        return '<div class="sg-inst rv d' + ((n % 3) + 1) + '">' +
+          '<div class="top"><span class="s">' + i.symbol + '</span><span class="cls">' + i.assetClass + '</span></div>' +
+          '<div class="n">' + i.name + '</div>' +
+          '<div class="p">' + money(i.priceCents) + '</div>' +
+          '<div class="c ' + (up ? 'up' : 'dn') + '" style="color:' + (up ? 'var(--teal)' : 'var(--red)') + '">' +
+          (up ? '+' : '') + i.changePct + '%</div>' + spark(up) + '</div>';
+      }).join('');
+
+      if (!reduce && 'IntersectionObserver' in window) {
+        var io2 = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io2.unobserve(e.target); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('#board .rv').forEach(function (el) { io2.observe(el); });
+      } else {
+        document.querySelectorAll('#board .rv').forEach(function (el) { el.classList.add('in'); });
+      }
     })
     .catch(function () {
-      ticker.style.animation = 'none';
-      ticker.innerHTML = '<div class="tick"><span>Market data unavailable</span></div>';
-      if (price) price.textContent = '—';
+      $('tape').innerHTML = '<div class="cell"><span class="p">Market data unavailable</span></div>';
+      $('board').innerHTML = '<div class="sg-inst"><div class="top"><span class="s">Feed offline</span></div>' +
+        '<div class="p" style="font-size:.9rem;color:var(--dim)">Prices load once the API is reachable.</div></div>';
+      var px = $('term-price'); if (px) px.textContent = '—';
     });
 })();
 </script>
