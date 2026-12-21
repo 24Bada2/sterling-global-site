@@ -228,7 +228,7 @@ section[id],div[id]{scroll-margin-top:86px}
 
 /* ---------- bottom: market access ---------- */
 .statstrip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;
-  background:linear-gradient(180deg,rgba(12,21,36,.92),rgba(14,16,21,.92))}
+  background:linear-gradient(180deg,rgba(17,20,27,.92),rgba(14,16,21,.92))}
 .statstrip>div{padding:22px 20px;border-right:1px solid var(--line)}
 .statstrip>div:last-child{border-right:0}
 .statstrip b{display:block;font-weight:700;font-size:1.5rem;line-height:1.1;letter-spacing:-.02em;color:var(--text)}
@@ -317,7 +317,7 @@ section[id],div[id]{scroll-margin-top:86px}
 
 /* three description cards under the device photograph */
 .ops-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.ops-card{background:linear-gradient(180deg,rgba(12,21,36,.95),rgba(14,16,21,.95));border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.ops-card{background:linear-gradient(180deg,rgba(17,20,27,.95),rgba(14,16,21,.95));border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:transform .3s,border-color .3s,box-shadow .3s}
 .ops-card:hover{transform:translateY(-4px);border-color:var(--line-2);box-shadow:0 18px 44px rgba(0,0,0,.45)}
 .ops-card h3{margin:0 0 10px;font-size:1.02rem;line-height:1.32;color:var(--text)}
 .ops-card p{margin:0;color:var(--dim);font-size:.88rem;line-height:1.65}
@@ -339,3 +339,14 @@ body{background:#0B0D12}
 .about{padding-bottom:0}
 .ops{padding-top:26px}
 @media (max-width:860px){ .ops{padding-top:22px} }
+
+
+/* one black canvas: no lighter section bands under the cards */
+.sec.alt{background:#0B0D12}
+.sec,.about{background:#0B0D12}
+.ops{background:#0B0D12}
+.ops-card{background:#11141B}
+
+/* the description cards share the exact treatment of every other card */
+.ops-card{background:linear-gradient(180deg,var(--navy-2),var(--navy-1));border:1px solid var(--line);border-radius:var(--r-lg)}
+.ops-card:hover{background:linear-gradient(180deg,var(--navy-2),var(--navy-1));border-color:var(--line-2)}
