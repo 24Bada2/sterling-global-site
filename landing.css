@@ -523,3 +523,8 @@ body > .msheet.open::before{opacity:1}
 body > .msheet.open{animation:mslide .4s cubic-bezier(.22,1,.36,1) both}
 @keyframes mslide{from{transform:translateX(100%)}to{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){body > .msheet.open{animation:none}}
+/* closed state is definitively off-screen and inert */
+body > .msheet:not(.open){visibility:hidden!important;pointer-events:none!important;transform:translateX(100%)!important}
+/* single source of truth: closed means not rendered at all */
+body > .msheet{display:none!important;transform:none!important;visibility:visible!important}
+body > .msheet.open{display:flex!important;animation:mslide .4s cubic-bezier(.22,1,.36,1)}
