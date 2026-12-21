@@ -350,3 +350,15 @@ body{background:#0B0D12}
 /* the description cards share the exact treatment of every other card */
 .ops-card{background:linear-gradient(180deg,var(--navy-2),var(--navy-1));border:1px solid var(--line);border-radius:var(--r-lg)}
 .ops-card:hover{background:linear-gradient(180deg,var(--navy-2),var(--navy-1));border-color:var(--line-2)}
+
+/* forex block */
+.forex{padding:56px 0 0;background:#0B0D12}
+.forex .pill{margin-bottom:18px}
+.forex-h2{margin:0 0 14px;font-size:clamp(1.85rem,4.5vw,2.85rem);line-height:1.1;letter-spacing:-.025em;max-width:20ch}
+.forex-h2 em{font-style:normal;color:var(--crimson-2)}
+.forex .lede{margin:0 0 32px;max-width:64ch;color:var(--dim);line-height:1.7}
+.chart-card{margin:0 0 16px;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#080A0E}
+.chart-card svg{display:block;width:100%;height:auto;max-height:340px}
+.info-card{background:linear-gradient(180deg,var(--navy-2),var(--navy-1));border:1px solid var(--line);border-radius:var(--r-lg);padding:24px}
+.info-card h3{margin:0 0 8px;font-size:1.02rem;line-height:1.3;color:var(--text)}
+.info-card p{margin:0;color:var(--dim);font-size:.9rem;line-height:1.65}
