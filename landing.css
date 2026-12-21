@@ -296,3 +296,21 @@ section[id],div[id]{scroll-margin-top:86px}
 @keyframes pillblink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.78)}}
 .about-media{margin:46px auto 0;max-width:1020px}
 @media (prefers-reduced-motion:reduce){.pill i::after{animation:none}}
+
+/* match the reference: pale pink pill, four figures in one row */
+.pill{background:#FFE7E9;color:#B0122E;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.pill i{background:rgba(200,18,46,.16)}
+.pill i::after{background:#E11D2E}
+.statstrip{grid-template-columns:repeat(4,1fr)}
+.statstrip > div{padding:16px 12px;border-right:1px solid rgba(255,255,255,.18)}
+.statstrip > div:last-child{border-right:0}
+.statstrip b{font-size:1.15rem;letter-spacing:-.01em}
+.statstrip span{font-size:.62rem;line-height:1.3;margin-top:5px}
+@media (max-width:560px){
+  .statstrip{grid-template-columns:repeat(4,1fr)}
+  .statstrip > div{padding:14px 8px;border-right:1px solid rgba(255,255,255,.18)}
+  .statstrip > div:nth-child(2){border-right:1px solid rgba(255,255,255,.18)}
+  .statstrip > div:nth-child(1),.statstrip > div:nth-child(2){border-bottom:0}
+  .statstrip b{font-size:.95rem}
+  .statstrip span{font-size:.56rem;letter-spacing:.01em}
+}
