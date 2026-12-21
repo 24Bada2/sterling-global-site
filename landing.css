@@ -398,3 +398,9 @@ body{background:#0B0D12}
 html[dir="rtl"] .lang{border-right:0;border-left:1px solid var(--line)}
 html[dir="rtl"] #langMenu{left:auto;right:0}
 html[dir="rtl"] body{text-align:right}
+
+/* second feature row + image slot */
+.feature-grid + .feature-grid{margin-top:16px}
+.fc-ph{aspect-ratio:16/10;display:grid;place-items:center;border-bottom:1px solid var(--line);
+  background:radial-gradient(120% 120% at 30% 0%,rgba(255,51,85,.08),transparent 60%),linear-gradient(180deg,#151A23,#0F131A);
+  color:#5A6675;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase}
