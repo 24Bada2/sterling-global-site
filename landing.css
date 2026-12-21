@@ -410,3 +410,14 @@ html[dir="rtl"] body{text-align:right}
 .forex-card img{aspect-ratio:21/9;object-position:50% 45%}
 .forex-card .fc-body{padding:24px}
 @media (max-width:900px){ .forex-card img{aspect-ratio:3/2} }
+
+/* closing block under the six cards */
+.pair-cta{margin-top:28px}
+.pair-cta .hero-cta{margin-top:0}
+.all-block{margin-top:56px;text-align:center}
+.all-h2{margin:18px auto 0;font-size:clamp(1.8rem,4.4vw,2.8rem);line-height:1.1;letter-spacing:-.025em;max-width:22ch}
+.all-block .lede{margin:16px auto 0;max-width:60ch;color:var(--dim);line-height:1.7}
+@media (max-width:720px){ .all-block{margin-top:40px} .pair-cta .btn{width:100%} }
+
+/* equal card heights: the body absorbs the longest copy */
+@media (min-width:901px){ .feature-card .fc-body{min-height:121px} }

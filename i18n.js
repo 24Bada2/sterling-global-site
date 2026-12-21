@@ -298,6 +298,40 @@
     if (T[l]) Object.keys(EXTRA2[l]).forEach(function (k) { T[l][k] = EXTRA2[l][k]; });
   });
 
+  
+  var EXTRA3 = {
+    en: { 'all.pill': 'Everything you need', 'all.h2': 'One platform. Infinite opportunities.',
+          'all.lede': 'From spot trading to AI signals, copy trading and pre-IPO shares — all in one elegant experience.',
+          'all.cta1': 'Trade forex now', 'all.cta2': 'View all pairs' },
+    es: { 'all.pill': 'Todo lo que necesita', 'all.h2': 'Una plataforma. Infinitas oportunidades.',
+          'all.lede': 'Desde el trading al contado hasta señales de IA, copy trading y acciones pre-IPO: todo en una experiencia elegante.',
+          'all.cta1': 'Opere en forex ahora', 'all.cta2': 'Ver todos los pares' },
+    fr: { 'all.pill': "Tout ce qu'il vous faut", 'all.h2': 'Une plateforme. Des opportunités infinies.',
+          'all.lede': "Du trading au comptant aux signaux IA, en passant par le copy trading et les actions pré-IPO : tout dans une expérience élégante.",
+          'all.cta1': 'Trader le forex maintenant', 'all.cta2': 'Voir toutes les paires' },
+    pt: { 'all.pill': 'Tudo o que precisa', 'all.h2': 'Uma plataforma. Oportunidades infinitas.',
+          'all.lede': 'Do trading à vista aos sinais de IA, copy trading e ações pré-IPO: tudo numa experiência elegante.',
+          'all.cta1': 'Negociar forex agora', 'all.cta2': 'Ver todos os pares' },
+    de: { 'all.pill': 'Alles, was Sie brauchen', 'all.h2': 'Eine Plattform. Unendliche Möglichkeiten.',
+          'all.lede': 'Vom Spot-Handel über KI-Signale und Copy-Trading bis zu Pre-IPO-Aktien – alles in einem eleganten Erlebnis.',
+          'all.cta1': 'Jetzt Forex handeln', 'all.cta2': 'Alle Paare ansehen' },
+    ar: { 'all.pill': 'كل ما تحتاجه', 'all.h2': 'منصة واحدة. فرص لا حصر لها.',
+          'all.lede': 'من التداول الفوري إلى إشارات الذكاء الاصطناعي ونسخ التداول وأسهم الطرح قبل الإدراج — كل ذلك في تجربة أنيقة واحدة.',
+          'all.cta1': 'تداول الفوركس الآن', 'all.cta2': 'عرض جميع الأزواج' },
+    hi: { 'all.pill': 'आपको जो चाहिए, सब कुछ', 'all.h2': 'एक प्लेटफ़ॉर्म। अनगिनत अवसर।',
+          'all.lede': 'स्पॉट ट्रेडिंग से AI सिग्नल, कॉपी ट्रेडिंग और प्री-IPO शेयर तक — सब एक सुंदर अनुभव में।',
+          'all.cta1': 'अभी फ़ॉरेक्स ट्रेड करें', 'all.cta2': 'सभी जोड़े देखें' },
+    zh: { 'all.pill': '您所需的一切', 'all.h2': '一个平台，无限机会。',
+          'all.lede': '从现货交易到 AI 信号、跟单交易和上市前股票，尽在一个优雅的体验中。',
+          'all.cta1': '立即交易外汇', 'all.cta2': '查看所有货币对' },
+    ro: { 'all.pill': 'Tot ce ai nevoie', 'all.h2': 'O platformă. Oportunități infinite.',
+          'all.lede': 'De la tranzacționare spot la semnale AI, copy trading și acțiuni pre-IPO — totul într-o experiență elegantă.',
+          'all.cta1': 'Tranzacționează forex acum', 'all.cta2': 'Vezi toate perechile' }
+  };
+  Object.keys(EXTRA3).forEach(function (l) {
+    if (T[l]) Object.keys(EXTRA3[l]).forEach(function (k) { T[l][k] = EXTRA3[l][k]; });
+  });
+
   var NAMES = { ro:'Română', en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
 
   function detect() {
@@ -341,12 +375,16 @@
       var key = el.__sgKey;
       if (key == null) {
         key = REV[norm(el.innerHTML)];
+        if (key == null && el.children.length === 1 && el.children[0].tagName === 'I') {
+          key = REV[norm(el.textContent)];
+          if (key != null) el.__sgIconHTML = el.children[0].outerHTML;
+        }
         if (key == null) continue;
         el.__sgKey = key;
       }
       var val = dict[key] != null ? dict[key] : T.en[key];
       if (val == null) continue;
-      el.innerHTML = val;
+      el.innerHTML = (el.__sgIconHTML || '') + val;
     }
     var tag = document.getElementById('langCode');
     if (tag) tag.textContent = code.toUpperCase();
