@@ -348,6 +348,22 @@
     if (T[l]) Object.keys(EXTRA4[l]).forEach(function (k) { T[l][k] = EXTRA4[l][k]; });
   });
 
+  
+  var EXTRA5 = {
+    en: { 'menu.home':'Home','menu.features':'Features','menu.markets':'Markets','menu.about':'About','menu.blog':'Blog','menu.faq':'FAQ','menu.contact':'Contact','menu.company':'Company','menu.careers':'Careers','menu.press':'Press','menu.glossary':'Glossary','menu.signin':'Sign in','menu.open':'Open free account' },
+    es: { 'menu.home':'Inicio','menu.features':'Funciones','menu.markets':'Mercados','menu.about':'Nosotros','menu.blog':'Blog','menu.faq':'Preguntas','menu.contact':'Contacto','menu.company':'Empresa','menu.careers':'Empleo','menu.press':'Prensa','menu.glossary':'Glosario','menu.signin':'Iniciar sesión','menu.open':'Abrir cuenta gratis' },
+    fr: { 'menu.home':'Accueil','menu.features':'Fonctionnalités','menu.markets':'Marchés','menu.about':'À propos','menu.blog':'Blog','menu.faq':'FAQ','menu.contact':'Contact','menu.company':'Société','menu.careers':'Carrières','menu.press':'Presse','menu.glossary':'Glossaire','menu.signin':'Se connecter','menu.open':'Ouvrir un compte gratuit' },
+    pt: { 'menu.home':'Início','menu.features':'Recursos','menu.markets':'Mercados','menu.about':'Sobre','menu.blog':'Blog','menu.faq':'Perguntas','menu.contact':'Contacto','menu.company':'Empresa','menu.careers':'Carreiras','menu.press':'Imprensa','menu.glossary':'Glossário','menu.signin':'Entrar','menu.open':'Abrir conta grátis' },
+    de: { 'menu.home':'Start','menu.features':'Funktionen','menu.markets':'Märkte','menu.about':'Über uns','menu.blog':'Blog','menu.faq':'FAQ','menu.contact':'Kontakt','menu.company':'Unternehmen','menu.careers':'Karriere','menu.press':'Presse','menu.glossary':'Glossar','menu.signin':'Anmelden','menu.open':'Konto kostenlos eröffnen' },
+    ar: { 'menu.home':'الرئيسية','menu.features':'الميزات','menu.markets':'الأسواق','menu.about':'من نحن','menu.blog':'المدونة','menu.faq':'الأسئلة','menu.contact':'اتصل بنا','menu.company':'الشركة','menu.careers':'الوظائف','menu.press':'الصحافة','menu.glossary':'المصطلحات','menu.signin':'تسجيل الدخول','menu.open':'افتح حسابًا مجانيًا' },
+    hi: { 'menu.home':'होम','menu.features':'विशेषताएँ','menu.markets':'बाज़ार','menu.about':'हमारे बारे में','menu.blog':'ब्लॉग','menu.faq':'सामान्य प्रश्न','menu.contact':'संपर्क','menu.company':'कंपनी','menu.careers':'करियर','menu.press':'प्रेस','menu.glossary':'शब्दावली','menu.signin':'साइन इन','menu.open':'मुफ़्त खाता खोलें' },
+    zh: { 'menu.home':'首页','menu.features':'功能','menu.markets':'市场','menu.about':'关于','menu.blog':'博客','menu.faq':'常见问题','menu.contact':'联系','menu.company':'公司','menu.careers':'招聘','menu.press':'新闻','menu.glossary':'术语','menu.signin':'登录','menu.open':'免费开户' },
+    ro: { 'menu.home':'Acasă','menu.features':'Funcții','menu.markets':'Piețe','menu.about':'Despre','menu.blog':'Blog','menu.faq':'Întrebări','menu.contact':'Contact','menu.company':'Companie','menu.careers':'Cariere','menu.press':'Presă','menu.glossary':'Glosar','menu.signin':'Conectare','menu.open':'Deschide cont gratuit' }
+  };
+  Object.keys(EXTRA5).forEach(function (l) {
+    if (T[l]) Object.keys(EXTRA5[l]).forEach(function (k) { T[l][k] = EXTRA5[l][k]; });
+  });
+
   var NAMES = { ro:'Română', en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
 
   function detect() {
