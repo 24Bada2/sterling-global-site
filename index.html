@@ -3,301 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sterling Global — Trade global markets with confidence</title>
-<meta name="description" content="Sterling Global: forex, indices, metals, equities and crypto on one book. Tiered leverage to 100x, margin checked before every fill, Bitcoin funding credited after review.">
+<title>Sterling Global — Trade forex, crypto &amp; stocks in one platform</title>
+<meta name="description" content="Trade forex, crypto and stocks in one platform. Global currencies, digital assets, equities and pre-IPO access through a single account.">
+<link rel="icon" href="assets/logo-64.png?v=5">
 <link rel="stylesheet" href="styles.css?v=5">
 <link rel="stylesheet" href="landing.css?v=5">
-<link rel="icon" href="assets/logo-64.png">
-<style>@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}</style>
 </head>
-<body class="sg">
+<body>
 
-<header class="sg-head" id="head">
-  <div class="sg-shell sg-nav">
-    <a class="sg-brand" href="/"><img src="assets/logo.png" alt="Sterling Global" width="34" height="34"> Sterling Global</a>
-    <nav class="links">
+<header class="hd" id="hd">
+  <div class="shell hd-in">
+    <a class="brand" href="index.html" aria-label="Sterling Global home">
+      <img src="assets/logo.png?v=5" alt="" width="30" height="30">
+      <span>Sterling Global</span>
+    </a>
+    <nav class="hd-nav">
       <a href="#markets">Markets</a>
       <a href="#accounts">Accounts</a>
-      <a href="#how">How it works</a>
+      <a href="#platform">Platform</a>
       <a href="#security">Security</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <div class="sg-actions">
-      <a class="sg-btn ghost" href="app.html">Sign in</a>
-      <a class="sg-btn red" href="app.html">Open account</a>
-      <button class="sg-burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile">
-        <i></i><i></i><i></i>
-      </button>
+    <div class="hd-act">
+      <a class="btn btn-ghost btn-sm hide-sm" href="app.html">Sign in</a>
+      <a class="btn btn-red btn-sm" href="app.html">Open account</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
     </div>
   </div>
+  <nav class="mnav" id="mnav">
+    <a href="#markets">Markets</a>
+    <a href="#accounts">Accounts</a>
+    <a href="#platform">Platform</a>
+    <a href="#security">Security</a>
+    <a href="#faq">FAQ</a>
+    <a href="app.html">Sign in</a>
+  </nav>
 </header>
 
-<div class="sg-mobile" id="mobile">
-  <a href="#markets">Markets</a>
-  <a href="#accounts">Accounts</a>
-  <a href="#how">How it works</a>
-  <a href="#security">Security</a>
-  <a href="#faq">FAQ</a>
-  <a href="app.html">Sign in</a>
-  <a class="sg-btn red wide" href="app.html">Open account</a>
-</div>
-
 <main>
-  <section class="sg-hero">
-    <svg class="sg-candles" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <g stroke="#24405F" stroke-width="1">
-        <line x1="0" y1="130" x2="600" y2="130"/><line x1="0" y1="260" x2="600" y2="260"/><line x1="0" y1="390" x2="600" y2="390"/>
-      </g>
-      <g fill="none" stroke-width="10" stroke-linecap="round">
-        <g stroke="#2ED3B7">
-          <line x1="60" y1="330" x2="60" y2="400"/><line x1="120" y1="300" x2="120" y2="370"/>
-          <line x1="180" y1="250" x2="180" y2="320"/><line x1="300" y1="200" x2="300" y2="270"/>
-          <line x1="420" y1="150" x2="420" y2="220"/><line x1="480" y1="120" x2="480" y2="190"/>
-        </g>
-        <g stroke="#C8102E">
-          <line x1="90" y1="310" x2="90" y2="380"/><line x1="150" y1="270" x2="150" y2="340"/>
-          <line x1="240" y1="230" x2="240" y2="300"/><line x1="360" y1="180" x2="360" y2="250"/>
-          <line x1="450" y1="140" x2="450" y2="210"/><line x1="540" y1="100" x2="540" y2="170"/>
-        </g>
-      </g>
-    </svg>
-    <div class="sg-shell sg-hero-grid">
-      <div class="sg-copy">
-        <span class="sg-pill">Multi-asset · Bitcoin funding</span>
-        <h1 class="sg-h1">Trade global markets <span>with confidence</span></h1>
-        <p class="sg-lede">Forex, indices, metals, equities and crypto on one book. Leverage from 20x to 100x, margin verified before every fill, and a client area that shows exactly how each figure is calculated.</p>
-        <div class="sg-cta">
-          <a class="sg-btn red" href="app.html">Open an account</a>
-          <a class="sg-btn ghost" href="#accounts">View account types</a>
-        </div>
-        <div class="sg-chips">
-          <span class="sg-chip"><svg viewBox="0 0 16 16" fill="none" stroke="#2ED3B7" stroke-width="2"><path d="M2 8.5l4 4 8-9"/></svg> Nine instruments</span>
-          <span class="sg-chip"><svg viewBox="0 0 16 16" fill="none" stroke="#2ED3B7" stroke-width="2"><path d="M2 8.5l4 4 8-9"/></svg> Instant market fills</span>
-          <span class="sg-chip"><svg viewBox="0 0 16 16" fill="none" stroke="#2ED3B7" stroke-width="2"><path d="M2 8.5l4 4 8-9"/></svg> Manual deposit review</span>
-        </div>
-      </div>
-
-      <div class="sg-herocard">
-        <div class="hd">
-          <span class="sym">BTCUSD</span>
-          <span class="live"><span class="sg-live-dot"></span> Indicative</span>
-        </div>
-        <div class="px" id="px">—</div>
-        <div class="delta" id="delta" style="color:var(--teal)">—</div>
-        <svg class="spark" viewBox="0 0 460 150" role="img" aria-label="Illustrative price path">
-          <defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#2ED3B7" stop-opacity=".24"/><stop offset="100%" stop-color="#2ED3B7" stop-opacity="0"/>
-          </linearGradient></defs>
-          <path fill="url(#f)" d="M0,118 L28,110 L56,116 L84,98 L112,104 L140,84 L168,92 L196,72 L224,80 L252,60 L280,68 L308,50 L336,58 L364,40 L392,48 L420,32 L460,24 L460,150 L0,150 Z"/>
-          <path class="sg-spark-line" fill="none" stroke="#2ED3B7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"
-                d="M0,118 L28,110 L56,116 L84,98 L112,104 L140,84 L168,92 L196,72 L224,80 L252,60 L280,68 L308,50 L336,58 L364,40 L392,48 L420,32 L460,24"/>
-        </svg>
-        <div class="foot">
-          <div><div class="k">Leverage</div><div class="v">20–100x</div></div>
-          <div><div class="k">Min deposit</div><div class="v">50k sats</div></div>
-          <div><div class="k">Review</div><div class="v">≤24h</div></div>
-        </div>
-      </div>
+<section class="hero">
+  <div class="orb" style="left:6%;top:22%;width:54px;height:54px;animation-delay:-2s">TSLA</div>
+  <div class="orb" style="right:9%;top:16%;width:62px;height:62px;animation-delay:-5s">BTC</div>
+  <div class="orb" style="right:22%;top:56%;width:48px;height:48px;animation-delay:-8s">EUR</div>
+  <div class="orb" style="left:14%;top:66%;width:44px;height:44px;animation-delay:-3s">AAPL</div>
+  <div class="shell">
+    <span class="hero-badge"><b>New</b> 3D live forex engine</span>
+    <h1>Trade forex, crypto &amp; stocks in <em>one platform.</em></h1>
+    <p class="lede">Discover a smarter way to trade and invest. Access global currencies, digital assets, equities, emerging pre-IPO opportunities, and intelligent AI-driven signals—all through one powerful platform built for modern investors.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="app.html">Open free account</a>
+      <a class="btn btn-ghost" href="#markets">Explore markets</a>
     </div>
-    <div class="sg-tape" id="markets">
-      <div class="rail" id="tape"><div class="cell"><span>Loading market data…</span></div></div>
-    </div>
-  </section>
-
-  <div class="sg-band">
-    <div class="sg-shell in">
-      <div><div class="n" data-count="9">0</div><div class="l">Instruments</div></div>
-      <div><div class="n" data-count="3">0</div><div class="l">Account types</div></div>
-      <div><div class="n" data-count="100" data-suffix="x">0</div><div class="l">Max leverage</div></div>
-      <div><div class="n" data-count="24" data-suffix="h">0</div><div class="l">Review window</div></div>
+    <div class="proof">
+      <div class="it">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5 4.7 1.3 6.8L12 17.4 5.9 20.6 7.2 13.8l-5-4.7 6.9-.8z"/></svg>
+        <span><b>4.9</b> · 120k+ traders</span>
+      </div>
+      <span class="sep"></span>
+      <div class="it">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/></svg>
+        <span>180+ countries</span>
+      </div>
+      <span class="sep"></span>
+      <div class="it">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>Bank-grade security</span>
+      </div>
     </div>
   </div>
+  <div class="tape" aria-label="Market prices">
+    <div class="tape-in" id="tape"><div class="cell"><span class="sym">Loading</span><span class="px">market feed…</span></div></div>
+  </div>
+</section>
 
-  <section class="sg-sec" id="accounts">
-    <div class="sg-shell">
-      <div class="sg-head-center rv">
-        <span class="sg-pill">Why Sterling Global</span>
-        <h2 class="sg-h2" style="margin-top:16px">Built around how you actually trade</h2>
-        <p class="sg-lede">Three account types, one order book. The ledger, the audit trail and the risk checks are the same whichever tier you open.</p>
-      </div>
-      <div class="sg-feats">
-        <div class="sg-feat rv"><div class="ph"><span>Image</span></div><div class="bd"><h3>Leverage that fits the book</h3><p>20x on Standard, 50x on Pro, 100x on Institutional. Margin is checked against your free balance before an order is accepted.</p></div></div>
-        <div class="sg-feat rv d1"><div class="ph"><span>Image</span></div><div class="bd"><h3>Nine markets, one ticket</h3><p>Forex majors, indices, metals, equities and crypto. Switch instrument without switching platform.</p></div></div>
-        <div class="sg-feat rv d2"><div class="ph"><span>Image</span></div><div class="bd"><h3>Deposits you can trace</h3><p>Each deposit carries its own amount, its own receipt and its own review record, so nothing arrives anonymously.</p></div></div>
-      </div>
-    </div>
-  </section>
+<section class="band" id="markets">
+  <div class="shell"><div class="band-in">
+    <div class="m"><div class="n" data-count="9">0</div><div class="l">Instruments</div></div>
+    <div class="m"><div class="n" data-count="3">0</div><div class="l">Account tiers</div></div>
+    <div class="m"><div class="n" data-count="100" data-suffix="x">0</div><div class="l">Max leverage</div></div>
+    <div class="m"><div class="n" data-count="24" data-suffix="h">0</div><div class="l">Deposit review</div></div>
+  </div></div>
+</section>
 
-  <section class="sg-sec alt" id="how">
-    <div class="sg-shell">
-      <div class="sg-head-center rv">
-        <span class="sg-pill">How it works</span>
-        <h2 class="sg-h2" style="margin-top:16px">From sign-up to first order</h2>
-      </div>
-      <div class="sg-steps">
-        <div class="sg-step rv"><div class="n">01</div><h3>Create your account</h3><p>Email, name, country and a password of at least ten characters. No deposit needed to look around.</p></div>
-        <div class="sg-step rv d1"><div class="n">02</div><h3>Choose a tier</h3><p>Standard, Pro or Institutional. You can hold more than one account under the same login.</p></div>
-        <div class="sg-step rv d2"><div class="n">03</div><h3>Fund with Bitcoin</h3><p>You are given the exact amount to send. Upload the receipt and verify it.</p></div>
-        <div class="sg-step rv d3"><div class="n">04</div><h3>Start trading</h3><p>Once the desk confirms the payment, your balance is credited and the order ticket goes live.</p></div>
-      </div>
+<section class="sec" id="platform">
+  <div class="shell">
+    <span class="pill rv">Why Sterling Global</span>
+    <h2 class="rv">Everything you need to trade, nothing you have to fight.</h2>
+    <p class="sub rv">One account for currencies, crypto, equities, metals and indices. Margin is checked before every fill, and every figure in your dashboard is calculated from your own order history.</p>
+    <div class="cards">
+      <article class="card rv"><div class="ph">Image</div><div class="bd"><h3>Nine markets, one book</h3><p>Forex majors, crypto pairs, US equities, gold and index CFDs side by side, priced from the same feed.</p></div></article>
+      <article class="card rv"><div class="ph">Image</div><div class="bd"><h3>Margin checked before the fill</h3><p>An order is rejected before it reaches the book if free margin will not cover it, so you never wake up to a negative balance.</p></div></article>
+      <article class="card rv"><div class="ph">Image</div><div class="bd"><h3>Bitcoin funding</h3><p>Fund with Bitcoin to one address. Each deposit carries its own amount so it can be matched to your account without ambiguity.</p></div></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sg-sec">
-    <div class="sg-shell">
-      <div class="sg-head-center rv">
-        <span class="sg-pill">Account types</span>
-        <h2 class="sg-h2" style="margin-top:16px">Three tiers. Same execution.</h2>
-      </div>
-      <div class="sg-aud">
-        <div class="sg-audc rv"><h3>Standard · 20x</h3><p>For a first book. All nine instruments, instant market execution, full order history and Bitcoin funding after review.</p></div>
-        <div class="sg-audc rv d1"><h3>Pro · 50x</h3><p>For active books. Higher margin efficiency, several accounts per client, and a position-level breakdown of every figure.</p></div>
-        <div class="sg-audc rv d2"><h3>Institutional · 100x</h3><p>For desks. The highest margin efficiency on the platform, operations reporting and an audit trail on every action.</p></div>
-      </div>
+<section class="sec alt" id="accounts">
+  <div class="shell">
+    <span class="pill rv">Accounts</span>
+    <h2 class="rv">Three tiers. Same execution.</h2>
+    <p class="sub rv">Leverage is the only thing that changes between them. Every tier gets the same instruments, the same fills and the same dashboard.</p>
+    <div class="cards">
+      <article class="card rv"><div class="bd"><h3>Standard</h3><p style="color:var(--crimson-2);font-weight:700;margin-top:6px">20x leverage</p><p>For a first account. Smaller size, wider room to learn.</p><a class="btn btn-ghost btn-sm" style="margin-top:16px" href="app.html?tier=standard">Open Standard</a></div></article>
+      <article class="card rv"><div class="bd"><h3>Pro</h3><p style="color:var(--crimson-2);font-weight:700;margin-top:6px">50x leverage</p><p>For active traders who need capital efficiency without extremes.</p><a class="btn btn-red btn-sm" style="margin-top:16px" href="app.html?tier=pro">Open Pro</a></div></article>
+      <article class="card rv"><div class="bd"><h3>Institutional</h3><p style="color:var(--crimson-2);font-weight:700;margin-top:6px">100x leverage</p><p>For desks running size across several instruments at once.</p><a class="btn btn-ghost btn-sm" style="margin-top:16px" href="app.html?tier=institutional">Open Institutional</a></div></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sg-sec alt" id="security">
-    <div class="sg-shell">
-      <div class="sg-head-center rv">
-        <span class="sg-pill">Security</span>
-        <h2 class="sg-h2" style="margin-top:16px">What we actually do</h2>
-        <p class="sg-lede">Specifics, not badges. These are the controls in the running system.</p>
-      </div>
-      <div class="sg-sec-grid">
-        <div class="sg-sec-card rv"><h3>Passwords are hashed with scrypt</h3><p>We never store a password, only a salted scrypt hash, so a database leak does not hand over logins.</p></div>
-        <div class="sg-sec-card rv d1"><h3>Sessions live on the server</h3><p>Cookies are httpOnly and expire after seven days. Signing out invalidates the session immediately.</p></div>
-        <div class="sg-sec-card rv d2"><h3>Roles are enforced, not hidden</h3><p>Client and operations are separate roles. Admin endpoints answer a client with a 403, not a hidden button.</p></div>
-        <div class="sg-sec-card rv d3"><h3>Every deposit is reviewed by a person</h3><p>A receipt enters a queue with the client, account and amount attached. Nothing is credited automatically.</p></div>
-      </div>
+<section class="sec">
+  <div class="shell">
+    <span class="pill rv">How it works</span>
+    <h2 class="rv">From sign-up to first fill in four steps.</h2>
+    <div class="steps">
+      <div class="step rv"><div class="num">01</div><h3>Create your account</h3><p>Email and password. Your account opens at zero, with nothing added on your behalf.</p></div>
+      <div class="step rv"><div class="num">02</div><h3>Fund with Bitcoin</h3><p>Send the exact amount shown to the deposit address and upload the receipt.</p></div>
+      <div class="step rv"><div class="num">03</div><h3>We verify it</h3><p>Our desk checks the transaction and credits your balance once it clears review.</p></div>
+      <div class="step rv"><div class="num">04</div><h3>Trade the markets</h3><p>Place a market order. Margin is verified, the fill is recorded, the position appears.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sg-sec" id="faq">
-    <div class="sg-shell">
-      <div class="sg-head-center rv"><span class="sg-pill">FAQ</span><h2 class="sg-h2" style="margin-top:16px">Questions, answered plainly</h2></div>
-      <div class="sg-faq">
-        <details class="rv"><summary>How do I deposit?</summary><div class="ans">Open a deposit in the client area and you are given one Bitcoin address and the exact amount to send. Pay that amount, upload a screenshot or PDF of the transfer, and press verify. The request goes to our desk for review.</div></details>
-        <details class="rv"><summary>How long does a deposit take to credit?</summary><div class="ans">Review is manual and usually completes within 24 hours. Your balance updates the moment it is approved, and the deposit shows its status in your history.</div></details>
-        <details class="rv"><summary>Why must I send the exact amount?</summary><div class="ans">Every deposit is given a unique satoshi amount so a single address can be matched to your account. Sending a different amount makes the payment hard to identify.</div></details>
-        <details class="rv"><summary>What leverage can I use?</summary><div class="ans">20x on Standard, 50x on Pro and 100x on Institutional. Leverage multiplies both gains and losses, and margin is checked before each order.</div></details>
-        <details class="rv"><summary>Can I withdraw?</summary><div class="ans">Not yet. The platform takes deposits and credits balances, but there is no payout path built. If you need withdrawals, do not fund an account here.</div></details>
-        <details class="rv"><summary>Are the prices live market data?</summary><div class="ans">They are indicative prices from the platform's own feed, consistent between the API and the screen so a fill matches the quote you were shown. They are not a licensed exchange feed.</div></details>
-      </div>
+<section class="sec alt">
+  <div class="shell">
+    <span class="pill rv">Built for</span>
+    <h2 class="rv">Whoever you are, the tools are the same.</h2>
+    <div class="aud">
+      <div class="a rv"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg></div><h3>First-time traders</h3><p>Start on Standard with 20x, size small, and see exactly what each position costs you in margin.</p></div>
+      <div class="a rv"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-6 4 3 5-7 4 4"/></svg></div><h3>Active traders</h3><p>Pro at 50x for capital efficiency, with free margin shown on every screen before you commit.</p></div>
+      <div class="a rv"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></div><h3>Desks and funds</h3><p>Institutional at 100x, multiple accounts under one login, and an audit trail on every action.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sg-sec">
-    <div class="sg-shell">
-      <div class="sg-ctaband rv">
-        <span class="sg-pill">Ready to trade?</span>
-        <h2 class="sg-h2" style="margin-top:16px">Open an account and place your first order</h2>
-        <p>Registration takes about a minute, and you can explore the platform before funding anything.</p>
-        <a class="sg-btn red" href="app.html">Create your account</a>
-      </div>
+<section class="sec" id="security">
+  <div class="shell">
+    <span class="pill rv">Security</span>
+    <h2 class="rv">What we actually do, in plain terms.</h2>
+    <p class="sub rv">No slogans. These are the controls running in the platform today.</p>
+    <div class="secgrid">
+      <div class="secitem rv"><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div><h3>Passwords are hashed, never stored</h3><p>Each password is run through scrypt with a unique salt. Nobody at the platform can read yours.</p></div></div>
+      <div class="secitem rv"><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><div><h3>Sessions expire server-side</h3><p>Sign-in issues an httpOnly cookie backed by a server record. Signing out kills it immediately.</p></div></div>
+      <div class="secitem rv"><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/></svg></div><div><h3>Roles are enforced in the API</h3><p>Clients cannot approve deposits or read another account. That check lives on the server, not in the page.</p></div></div>
+      <div class="secitem rv"><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><div><h3>Every action is logged</h3><p>Registrations, orders, deposits and approvals are written to an append-only audit table.</p></div></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="sec alt" id="faq">
+  <div class="shell">
+    <span class="pill rv">FAQ</span>
+    <h2 class="rv">Questions worth asking before you fund.</h2>
+    <div class="faq">
+      <details><summary>How do deposits work?</summary><p>You are given one Bitcoin address and an exact amount in satoshis. Send that exact amount, upload the transaction receipt, and the deposit enters our review queue. Your balance is credited once it is approved.</p></details>
+      <details><summary>Why must the amount be exact?</summary><p>One address receives every client's deposit, so the amount is what identifies yours. If you send a different figure, it has to be matched by hand, which takes longer.</p></details>
+      <details><summary>How long does verification take?</summary><p>Deposits are reviewed by hand, so treat it as up to 24 hours. Nothing is credited automatically.</p></details>
+      <details><summary>Can I withdraw?</summary><p>Not yet. Withdrawals are not built, and there is no payout rail behind this platform. Do not deposit funds you need to get back until that changes.</p></details>
+      <details><summary>What leverage do I get?</summary><p>Standard 20x, Pro 50x, Institutional 100x. Margin is checked before an order is accepted, and free margin is shown on the account screen.</p></details>
+      <details><summary>Where do prices come from?</summary><p>Prices are generated by the platform's own pricing service and are indicative. They are not a live institutional feed, and a fill can differ from the figure you saw.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="shell">
+  <div class="ctaband rv">
+    <h2>Ready to trade the markets?</h2>
+    <p>Open an account in under a minute. No card, no paperwork, and nothing added to your balance until you fund it yourself.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="app.html">Open free account</a>
+      <a class="btn btn-ghost" href="#faq">Read the FAQ</a>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="sg-foot">
-  <div class="sg-shell">
-    <div class="cols">
+<footer class="ft">
+  <div class="shell">
+    <div class="ft-grid">
       <div>
-        <div class="sg-brand" style="margin-bottom:12px"><img src="assets/logo.png" alt="" width="34" height="34"> Sterling Global</div>
-        <p style="font-size:.86rem;color:var(--dim)">Multi-asset trading platform.</p>
+        <a class="brand" href="index.html"><img src="assets/logo.png?v=5" alt="" width="28" height="28"><span>Sterling Global</span></a>
+        <p class="about">A multi-asset trading platform for currencies, crypto, equities, metals and indices, funded in Bitcoin.</p>
       </div>
-      <div>
-        <h4>Platform</h4>
-        <a href="app.html">Client area</a>
-        <a href="#accounts">Account types</a>
-        <a href="#security">Security</a>
-      </div>
-      <div>
-        <h4>Support</h4>
-        <a href="#faq">FAQ</a>
-        <a href="#how">How it works</a>
-        <a href="#markets">Markets</a>
-      </div>
+      <div><h4>Platform</h4><a href="#markets">Markets</a><a href="#accounts">Accounts</a><a href="#security">Security</a></div>
+      <div><h4>Get started</h4><a href="app.html">Open account</a><a href="app.html">Sign in</a><a href="#faq">FAQ</a></div>
+      <div><h4>Contact</h4><a href="app.html">Support desk</a></div>
     </div>
-    <p class="sg-legal">Trading leveraged products carries a substantial risk of loss and is not suitable for every investor. Prices shown are indicative and may differ from the price at which an order is filled. Deposits are credited after manual review and withdrawals are not currently available. Nothing on this site is investment advice or a personal recommendation.</p>
+    <p class="risk">Trading leveraged products carries a substantial risk of loss and is not suitable for every investor. Prices shown are indicative and may differ from the price at which an order is filled. Withdrawals are not currently available. Nothing on this page is investment advice.</p>
   </div>
 </footer>
 
-<script src="config.js?v=5"></script>
 <script>
-(function () {
-  'use strict';
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var API = String(window.SG_API_BASE || '').replace(/\/$/, '');
-  var $ = function (id) { return document.getElementById(id); };
+(function(){
+  var hd = document.getElementById('hd');
+  var burger = document.getElementById('burger');
+  var mnav = document.getElementById('mnav');
 
-  var head = $('head');
-  var stick = function () { head.classList.toggle('stuck', window.scrollY > 6); };
-  window.addEventListener('scroll', stick, { passive: true });
-  stick();
+  addEventListener('scroll', function(){ hd.classList.toggle('stuck', scrollY > 8); }, { passive: true });
 
-  var burger = $('burger'), menu = $('mobile');
-  burger.addEventListener('click', function () {
-    var open = burger.getAttribute('aria-expanded') === 'true';
-    burger.setAttribute('aria-expanded', String(!open));
-    menu.classList.toggle('open', !open);
+  burger.addEventListener('click', function(){
+    var open = mnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
-  menu.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
-  });
+  mnav.addEventListener('click', function(e){ if (e.target.tagName === 'A') mnav.classList.remove('open'); });
 
-  var rvs = document.querySelectorAll('.rv');
-  if (reduce || !('IntersectionObserver' in window)) {
-    rvs.forEach(function (el) { el.classList.add('in'); });
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // scroll reveals
+  var items = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window) || reduce) {
+    items.forEach(function(el){ el.classList.add('in'); });
   } else {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-    rvs.forEach(function (el) { io.observe(el); });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en, i){
+        if (!en.isIntersecting) return;
+        en.target.style.transitionDelay = Math.min(i * 70, 280) + 'ms';
+        en.target.classList.add('in');
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function(el){ io.observe(el); });
   }
 
-  function count(el) {
-    var t = Number(el.dataset.count || 0), s = el.dataset.suffix || '';
-    if (reduce || !t) { el.textContent = t + s; return; }
-    var t0 = performance.now();
-    (function step(now) {
-      var p = Math.min(1, (now - t0) / 1100);
-      el.textContent = Math.round(t * (1 - Math.pow(1 - p, 3))) + s;
+  // count-up
+  function countUp(el){
+    var target = parseFloat(el.dataset.count || '0');
+    var suffix = el.dataset.suffix || '';
+    if (reduce) { el.textContent = target + suffix; return; }
+    var start = performance.now(), dur = 1100;
+    function step(now){
+      var p = Math.min((now - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
       if (p < 1) requestAnimationFrame(step);
-    })(t0);
+    }
+    requestAnimationFrame(step);
   }
   var nums = document.querySelectorAll('[data-count]');
   if ('IntersectionObserver' in window) {
-    var co = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { count(e.target); co.unobserve(e.target); } });
-    }, { threshold: 0.6 });
-    nums.forEach(function (el) { co.observe(el); });
-  } else { nums.forEach(count); }
+    var io2 = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { countUp(e.target); io2.unobserve(e.target); } });
+    }, { threshold: 0.4 });
+    nums.forEach(function(n){ io2.observe(n); });
+  } else { nums.forEach(countUp); }
 
-  var money = function (c) { return (c / 100).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
-
-  fetch(API + '/api/market')
-    .then(function (r) { if (!r.ok) throw new Error('feed'); return r.json(); })
-    .then(function (data) {
-      var list = data.instruments || [];
-      var btc = list.filter(function (i) { return i.symbol === 'BTCUSD'; })[0];
-      if (btc) {
-        $('px').textContent = '$' + money(btc.priceCents);
-        var d = $('delta');
-        d.textContent = (btc.changePct >= 0 ? '+' : '') + btc.changePct + '% today';
-        d.style.color = btc.changePct >= 0 ? 'var(--teal)' : '#FF5C72';
-      }
-      var cell = function (i) {
-        var up = i.changePct >= 0;
-        return '<div class="cell"><b>' + i.symbol + '</b><span>' + money(i.priceCents) + '</span><span class="' +
-          (up ? 'sg-up' : 'sg-dn') + '">' + (up ? '+' : '') + i.changePct + '%</span></div>';
-      };
-      var row = list.map(cell).join('');
-      $('tape').innerHTML = row + row;
+  // market tape
+  var base = (window.SG_API_BASE || '').replace(/\/$/, '');
+  fetch(base + '/api/market', { credentials: base ? 'include' : 'same-origin' })
+    .then(function(r){ if (!r.ok) throw new Error('feed'); return r.json(); })
+    .then(function(d){
+      var list = (d.instruments || []);
+      if (!list.length) throw new Error('empty');
+      var html = list.map(function(i){
+        var up = (i.changePct || 0) >= 0;
+        var px = (i.priceCents / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        var chg = (up ? '+' : '') + (i.changePct || 0).toFixed(2) + '%';
+        return '<div class="cell"><span class="sym">' + i.symbol + '</span><span class="px">' + px + '</span><span class="' + (up ? 'up' : 'dn') + '">' + chg + '</span></div>';
+      }).join('');
+      document.getElementById('tape').innerHTML = html + html;
     })
-    .catch(function () {
-      $('tape').innerHTML = '<div class="cell"><span>Market data unavailable</span></div>';
-      var p = $('px'); if (p) p.textContent = '—';
+    .catch(function(){
+      document.getElementById('tape').innerHTML = '<div class="cell"><span class="sym">Market feed</span><span class="px">unavailable</span></div>';
     });
 })();
 </script>
