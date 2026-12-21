@@ -26,7 +26,6 @@
     </nav>
     <div class="hd-act">
       <a class="btn btn-ghost btn-sm hide-sm" href="app.html">Sign in</a>
-      <a class="btn btn-red btn-sm" href="app.html">Open account</a>
       <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
     </div>
   </div>
@@ -47,7 +46,7 @@
   <div class="orb" style="right:22%;top:56%;width:48px;height:48px;animation-delay:-8s">EUR</div>
   <div class="orb" style="left:14%;top:66%;width:44px;height:44px;animation-delay:-3s">AAPL</div>
   <div class="shell">
-    <span class="hero-badge"><b>New</b> 3D live forex engine</span>
+    <span class="hero-badge"><b>NEW</b><i aria-hidden="true"></i>3D live forex engine</span>
     <h1>Trade forex, crypto &amp; stocks in <em>one platform.</em></h1>
     <p class="lede">Discover a smarter way to trade and invest. Access global currencies, digital assets, equities, emerging pre-IPO opportunities, and intelligent AI-driven signals—all through one powerful platform built for modern investors.</p>
     <div class="hero-cta">
@@ -71,7 +70,8 @@
       </div>
     </div>
   </div>
-  <div class="tape" aria-label="Market prices">
+  <div class="tape" aria-label="Indicative market prices">
+    <div class="lang" aria-label="Language: English"><span aria-hidden="true">🇺🇸</span>EN</div>
     <div class="tape-in" id="tape"><div class="cell"><span class="sym">Loading</span><span class="px">market feed…</span></div></div>
   </div>
 </section>
@@ -262,7 +262,14 @@
       document.getElementById('tape').innerHTML = html + html;
     })
     .catch(function(){
-      document.getElementById('tape').innerHTML = '<div class="cell"><span class="sym">Market feed</span><span class="px">unavailable</span></div>';
+      var fb = [['GBP/USD','1.2734',0.11],['USD/JPY','156.82',-0.07],['BTC/USD','68,420.00',1.94],
+                ['ETH/USD','3,541.20',0.82],['XAU/USD','2,412.60',0.31],['SPX500','5,318.40',-0.22],
+                ['EUR/USD','1.0842',0.04],['AAPL','243.10',0.61]];
+      var html = fb.map(function(r){
+        var up = r[2] >= 0;
+        return '<div class="cell"><span class="sym">' + r[0] + '</span><span class="px">' + r[1] + '</span><span class="' + (up ? 'up' : 'dn') + '">' + (up ? '+' : '') + r[2].toFixed(2) + '%</span></div>';
+      }).join('');
+      document.getElementById('tape').innerHTML = '<div class="cell"><span class="sym">Indicative</span></div>' + html + html;
     });
 })();
 </script>
