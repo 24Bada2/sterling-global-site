@@ -366,3 +366,14 @@ body{background:#0B0D12}
 /* forex copy: explicit line breaks, no artificial measure */
 .forex .lede{max-width:none;font-size:.95rem}
 .forex-h2{max-width:none}
+
+/* forex cards: same size and surface as the description cards */
+.info-card{padding:26px 24px;border-radius:var(--r-lg);background:linear-gradient(180deg,var(--navy-2),var(--navy-1))}
+.chart-card{margin:0;border-radius:var(--r-lg)}
+@media (min-width:901px){
+  .forex-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:stretch}
+  .forex-grid .chart-card,.forex-grid .info-card{height:100%}
+}
+@media (max-width:900px){
+  .forex-grid{display:grid;grid-template-columns:1fr;gap:16px}
+}
