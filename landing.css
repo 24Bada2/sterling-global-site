@@ -334,3 +334,8 @@ body{background:#0B0D12}
 .ops-card{background:#11141B;border:1px solid rgba(255,255,255,.07);border-radius:14px;box-shadow:none}
 .ops-card:hover{background:#141821;border-color:rgba(255,255,255,.12)}
 .sec.alt{background:#0E1015}
+
+/* pull the description cards up against the device photograph */
+.about{padding-bottom:0}
+.ops{padding-top:26px}
+@media (max-width:860px){ .ops{padding-top:22px} }
