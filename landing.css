@@ -357,23 +357,18 @@ body{background:#0B0D12}
 .forex-h2{margin:0 0 14px;font-size:clamp(1.85rem,4.5vw,2.85rem);line-height:1.1;letter-spacing:-.025em;max-width:20ch}
 .forex-h2 em{font-style:normal;color:var(--crimson-2)}
 .forex .lede{margin:0 0 32px;max-width:64ch;color:var(--dim);line-height:1.7}
-.chart-card{margin:0 0 16px;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#080A0E}
-.chart-card svg{display:block;width:100%;height:auto;max-height:340px}
-.info-card{background:linear-gradient(180deg,var(--navy-2),var(--navy-1));border:1px solid var(--line);border-radius:var(--r-lg);padding:24px}
-.info-card h3{margin:0 0 8px;font-size:1.02rem;line-height:1.3;color:var(--text)}
-.info-card p{margin:0;color:var(--dim);font-size:.9rem;line-height:1.65}
 
 /* forex copy: explicit line breaks, no artificial measure */
 .forex .lede{max-width:none;font-size:.95rem}
 .forex-h2{max-width:none}
 
-/* forex cards: same size and surface as the description cards */
-.info-card{padding:26px 24px;border-radius:var(--r-lg);background:linear-gradient(180deg,var(--navy-2),var(--navy-1))}
-.chart-card{margin:0;border-radius:var(--r-lg)}
-@media (min-width:901px){
-  .forex-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:stretch}
-  .forex-grid .chart-card,.forex-grid .info-card{height:100%}
-}
+/* ---------- forex block: one definition ---------- */
+.chart-card{margin:0 0 16px;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#000}
+.chart-card img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:50% 38%}
+.forex-info .info-card{min-height:202px}
+.info-card h3{margin:0 0 10px;font-size:1.02rem;line-height:1.32;color:var(--text)}
+.info-card p{margin:0;color:var(--dim);font-size:.88rem;line-height:1.65}
 @media (max-width:900px){
-  .forex-grid{display:grid;grid-template-columns:1fr;gap:16px}
+  .chart-card img{aspect-ratio:3/2}
+  .forex-info .info-card{min-height:0}
 }
