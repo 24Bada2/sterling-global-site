@@ -332,6 +332,22 @@
     if (T[l]) Object.keys(EXTRA3[l]).forEach(function (k) { T[l][k] = EXTRA3[l][k]; });
   });
 
+  
+  var EXTRA4 = {
+    en: { 'all.h2': 'One platform. <em>Infinite opportunities.</em>' },
+    es: { 'all.h2': 'Una plataforma. <em>Infinitas oportunidades.</em>' },
+    fr: { 'all.h2': 'Une plateforme. <em>Des opportunités infinies.</em>' },
+    pt: { 'all.h2': 'Uma plataforma. <em>Oportunidades infinitas.</em>' },
+    de: { 'all.h2': 'Eine Plattform. <em>Unendliche Möglichkeiten.</em>' },
+    ar: { 'all.h2': 'منصة واحدة. <em>فرص لا حصر لها.</em>' },
+    hi: { 'all.h2': 'एक प्लेटफ़ॉर्म। <em>अनगिनत अवसर।</em>' },
+    zh: { 'all.h2': '一个平台，<em>无限机会。</em>' },
+    ro: { 'all.h2': 'O platformă. <em>Oportunități infinite.</em>' }
+  };
+  Object.keys(EXTRA4).forEach(function (l) {
+    if (T[l]) Object.keys(EXTRA4[l]).forEach(function (k) { T[l][k] = EXTRA4[l][k]; });
+  });
+
   var NAMES = { ro:'Română', en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
 
   function detect() {
