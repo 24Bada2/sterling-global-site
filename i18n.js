@@ -225,10 +225,38 @@
       'f2.t': '每周 5 天、全天 24 小时', 'f2.b': '悉尼、东京、伦敦、纽约：您的图表从不休息。',
       'ft.about': '面向货币、加密货币、股票、金属和指数的多资产交易平台，以比特币入金。',
       'ft.risk': '交易杠杆产品存在重大亏损风险，并非适合所有投资者。所示价格仅供参考，可能与实际成交价不同。目前暂不支持出金。本页内容不构成任何投资建议。'
+    },
+    ro: {
+      'nav.markets': 'Piețe', 'nav.operations': 'Operațiuni', 'nav.signin': 'Conectare',
+      'hero.new': 'NOU', 'hero.badge': 'MOTOR FOREX LIVE 3D',
+      'hero.h1': 'Tranzacționați forex, cripto și acțiuni pe <em>o singură platformă.</em>',
+      'hero.lede': 'Descoperiți o modalitate mai inteligentă de a tranzacționa și investi. Accesați valute globale, active digitale, acțiuni, oportunități pre-IPO emergente și semnale inteligente bazate pe AI, toate printr-o singură platformă puternică, creată pentru investitorii moderni.',
+      'hero.cta1': 'Deschideți cont gratuit', 'hero.cta2': 'Explorați piețele',
+      'hero.p1': '4.9 · peste 120k traderi', 'hero.p2': 'peste 180 de țări', 'hero.p3': 'Securitate de nivel bancar',
+      'about.pill': 'Creat pentru acces serios la piețe.',
+      'about.h2': 'Tranzacționați cu structură, nu<br>din presupuneri.',
+      'about.lede': 'Descoperiți oportunități globale de tranzacționare și investiții în forex, acțiuni, indici, mărfuri, copy trading administrat și piețe private, toate conectate printr-o singură platformă.',
+      'stat.volume': 'volum tranzacționat în 24h', 'stat.traders': 'traderi activi',
+      'stat.countries': 'țări acceptate', 'stat.instruments': 'instrumente tranzacționabile',
+      'ops1.t': 'Acoperire de piață pentru portofolii reale',
+      'ops1.b': 'Construiți expunere pe perechi valutare majore, indici bursieri globali, acțiuni selectate, mărfuri și oportunități pre-IPO fără a trece între instrumente separate.',
+      'ops2.t': 'Produse administrate din panou',
+      'ops2.b': 'Planurile, copy-traderii, semnalele, creditele, metodele de plată și setările de cont sunt controlate din panoul de administrare, astfel încât fiecare secțiune publică poate fi actualizată fără a modifica codul.',
+      'ops3.t': 'Creat pentru operațiunile contului',
+      'ops3.b': 'Depunerile, retragerile, KYC, cererile de copy-trade și acțiunile de portofoliu sunt înregistrate în baza de date și verificate din panoul de administrare înainte de actualizarea soldurilor.',
+      'fx.pill': 'Forex • Piețe globale live',
+      'fx.h2': 'Cea mai mare piață din lume,<br><em>în buzunarul tău.</em>',
+      'fx.lede': 'Conectați-vă la piețele valutare globale cu<br>acces fără întreruperi la o gamă largă de perechi forex. Beneficiați de prețuri competitive,<br>lichiditate profundă și execuție precisă,<br>de luni până vineri.',
+      'fx.t': 'Perechi majore, spread-uri mici',
+      'fx.b': 'EUR/USD de la 0,1 pip. GBP/USD, USD/JPY, AUD/USD — execuție sub 30ms.',
+      'f1.t': 'Peste 70 de perechi valutare', 'f1.b': 'Perechi majore, minore și de pe piețele emergente — toate dintr-un singur portofel.',
+      'f2.t': '24/5 non-stop', 'f2.b': 'Sydney, Tokyo, Londra, New York — graficele nu dorm niciodată.',
+      'ft.about': 'O platformă de tranzacționare multi-activ pentru valute, cripto, acțiuni, metale și indici, finanțată în Bitcoin.',
+      'ft.risk': 'Tranzacționarea produselor cu efect de levier implică un risc substanțial de pierdere și nu este potrivită pentru orice investitor. Prețurile afișate sunt orientative și pot diferi de prețul la care se execută un ordin. Retragerile nu sunt disponibile în acest moment. Nimic de pe această pagină nu reprezintă consultanță de investiții.'
     }
   };
 
-  var NAMES = { en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
+  var NAMES = { ro:'Română', en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
 
   function detect() {
     try { var saved = localStorage.getItem('sg-lang'); if (saved && T[saved]) return saved; } catch (e) {}
