@@ -214,3 +214,14 @@ img{max-width:100%;display:block}
 .cell .dn{color:#FF5A6E}
 
 section[id],div[id]{scroll-margin-top:86px}
+
+/* ---------- badge: live indicator ---------- */
+.hero-badge{padding-left:12px}
+.hero-badge b{background:none;color:var(--crimson-2);font-size:.66rem;letter-spacing:.14em}
+.hero-badge i.live{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:var(--crimson-2);position:relative;display:block}
+.hero-badge i.live::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--crimson-2);animation:ping 1.5s cubic-bezier(0,0,.2,1) infinite}
+.hero-badge i.sep{width:3px;height:3px;flex:0 0 3px;border-radius:50%;background:#8494A6;display:block}
+@keyframes ping{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+  .hero-badge i.live::after{animation:none;opacity:0}
+}
