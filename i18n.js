@@ -256,6 +256,32 @@
     }
   };
 
+
+  var EXTRA = {
+    en: {'f3.t':'Trade from anywhere','f3.b':'Native iOS and Android apps with one-tap order entry and live alerts.',
+         'f4.t':'AI signals + auto-execute','f4.b':'Curated forex setups with entry, TP and SL \u2014 auto-routed to your account.'},
+    es: {'f3.t':'Opere desde cualquier lugar','f3.b':'Aplicaciones nativas para iOS y Android con env\u00edo de \u00f3rdenes en un toque y alertas en vivo.',
+         'f4.t':'Se\u00f1ales de IA + ejecuci\u00f3n autom\u00e1tica','f4.b':'Configuraciones de forex seleccionadas con entrada, TP y SL \u2014 dirigidas autom\u00e1ticamente a su cuenta.'},
+    fr: {'f3.t':"Tradez depuis n'importe o\u00f9",'f3.b':"Applications natives iOS et Android avec passage d'ordre en un geste et alertes en direct.",
+         'f4.t':'Signaux IA + ex\u00e9cution automatique','f4.b':"Des configurations forex s\u00e9lectionn\u00e9es avec entr\u00e9e, TP et SL \u2014 rout\u00e9es automatiquement vers votre compte."},
+    pt: {'f3.t':'Negocie de qualquer lugar','f3.b':'Aplicativos nativos para iOS e Android com envio de ordens em um toque e alertas ao vivo.',
+         'f4.t':'Sinais de IA + execu\u00e7\u00e3o autom\u00e1tica','f4.b':'Configura\u00e7\u00f5es de forex selecionadas com entrada, TP e SL \u2014 encaminhadas automaticamente para a sua conta.'},
+    de: {'f3.t':'Handeln von \u00fcberall','f3.b':'Native iOS- und Android-Apps mit Ordereingabe per Tipp und Live-Warnungen.',
+         'f4.t':'KI-Signale + Auto-Ausf\u00fchrung','f4.b':'Kuratierte Forex-Setups mit Einstieg, TP und SL \u2014 automatisch auf Ihr Konto geleitet.'},
+    ar: {'f3.t':'\u062a\u062f\u0627\u0648\u0644 \u0645\u0646 \u0623\u064a \u0645\u0643\u0627\u0646','f3.b':'\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0623\u0635\u0644\u064a\u0629 \u0644\u0646\u0638\u0627\u0645\u064a iOS \u0648Android \u0645\u0639 \u0625\u062f\u062e\u0627\u0644 \u0627\u0644\u0623\u0648\u0627\u0645\u0631 \u0628\u0644\u0645\u0633\u0629 \u0648\u0627\u062d\u062f\u0629 \u0648\u062a\u0646\u0628\u064a\u0647\u0627\u062a \u0645\u0628\u0627\u0634\u0631\u0629.',
+         'f4.t':'\u0625\u0634\u0627\u0631\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a + \u062a\u0646\u0641\u064a\u0630 \u062a\u0644\u0642\u0627\u0626\u064a','f4.b':'\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0641\u0648\u0631\u0643\u0633 \u0645\u062e\u062a\u0627\u0631\u0629 \u0645\u0639 \u0633\u0639\u0631 \u0627\u0644\u062f\u062e\u0648\u0644 \u0648\u0627\u0644\u0647\u062f\u0641 \u0648\u0648\u0642\u0641 \u0627\u0644\u062e\u0633\u0627\u0631\u0629 \u2014 \u062a\u064f\u0648\u062c\u0651\u0647 \u062a\u0644\u0642\u0627\u0626\u064a\u064b\u0627 \u0625\u0644\u0649 \u062d\u0633\u0627\u0628\u0643.'},
+    hi: {'f3.t':'\u0915\u0939\u0940\u0902 \u0938\u0947 \u092d\u0940 \u091f\u094d\u0930\u0947\u0921 \u0915\u0930\u0947\u0902','f3.b':'iOS \u0914\u0930 Android \u0915\u0947 \u0928\u0947\u091f\u093f\u0935 \u0910\u092a, \u090f\u0915 \u091f\u0948\u092a \u092e\u0947\u0902 \u0911\u0930\u094d\u0921\u0930 \u0914\u0930 \u0932\u093e\u0907\u0935 \u0905\u0932\u0930\u094d\u091f \u0915\u0947 \u0938\u093e\u0925\u0964',
+         'f4.t':'AI \u0938\u093f\u0917\u094d\u0928\u0932 + \u0911\u091f\u094b-\u090f\u0917\u094d\u091c\u0940\u0915\u094d\u092f\u0942\u0936\u0928','f4.b':'\u090f\u0902\u091f\u094d\u0930\u0940, TP \u0914\u0930 SL \u0915\u0947 \u0938\u093e\u0925 \u091a\u0941\u0928\u0947 \u0939\u0941\u090f \u092b\u093c\u0949\u0930\u0947\u0915\u094d\u0938 \u0938\u0947\u091f\u0905\u092a \u2014 \u0938\u0940\u0927\u0947 \u0906\u092a\u0915\u0947 \u0916\u093e\u0924\u0947 \u092e\u0947\u0902 \u092d\u0947\u091c\u0947 \u091c\u093e\u0924\u0947 \u0939\u0948\u0902\u0964'},
+    zh: {'f3.t':'\u968f\u65f6\u968f\u5730\u4ea4\u6613','f3.b':'\u539f\u751f iOS \u548c Android \u5e94\u7528\uff0c\u4e00\u952e\u4e0b\u5355\uff0c\u5b9e\u65f6\u63d0\u9192\u3002',
+         'f4.t':'AI \u4fe1\u53f7 + \u81ea\u52a8\u6267\u884c','f4.b':'\u7cbe\u9009\u5916\u6c47\u4ea4\u6613\u65b9\u6848\uff0c\u5305\u542b\u5165\u573a\u3001\u6b62\u76c8\u548c\u6b62\u635f\uff0c\u81ea\u52a8\u8def\u7531\u81f3\u60a8\u7684\u8d26\u6237\u3002'},
+    ro: {'f3.t':'Tranzac\u021biona\u021bi de oriunde','f3.b':'Aplica\u021bii native iOS \u0219i Android cu introducerea ordinelor dintr-o atingere \u0219i alerte live.',
+         'f4.t':'Semnale AI + execu\u021bie automat\u0103','f4.b':'Set\u0103ri forex selectate cu intrare, TP \u0219i SL \u2014 direc\u021bionate automat c\u0103tre contul dumneavoastr\u0103.'}
+  };
+  Object.keys(EXTRA).forEach(function (l) {
+    if (!T[l]) return;
+    Object.keys(EXTRA[l]).forEach(function (k) { T[l][k] = EXTRA[l][k]; });
+  });
+
   var NAMES = { ro:'Română', en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
 
   function detect() {
@@ -270,7 +296,14 @@
     return 'en';
   }
 
-  function norm(t) { return String(t).replace(/\s+/g, ' ').trim(); }
+  function norm(t) {
+    return String(t)
+      .replace(/&mdash;/g, '\u2014').replace(/&ndash;/g, '\u2013')
+      .replace(/&amp;/g, '&').replace(/&bull;/g, '\u2022')
+      .replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/\s+/g, ' ').trim();
+  }
   var REV = null;
   function buildReverse() {
     REV = {};
