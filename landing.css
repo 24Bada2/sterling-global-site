@@ -513,3 +513,13 @@ body > .msheet .msheet-cta{padding:16px 18px 0;gap:10px;border-top:1px solid #1B
 body > .msheet .msheet-cta .btn{width:100%;justify-content:center;height:48px;border-radius:12px;font-weight:600;font-size:.95rem}
 body > .msheet .msheet-cta .btn-ghost{background:transparent;border:1px solid #2A303C;color:#F3F5F8}
 body > .msheet .msheet-cta .btn-red{background:#E23A46;border:1px solid #E23A46;color:#fff}
+/* the menu is a right-hand panel at ~85% width, not a full-screen sheet */
+body > .msheet{left:auto!important;right:0!important;top:0!important;bottom:0!important;
+  width:85vw!important;max-width:430px!important;height:100dvh!important;max-height:100dvh!important;
+  border-radius:0!important;box-shadow:none!important}
+body > .msheet::before{content:"";position:fixed;inset:0;background:rgba(4,6,10,.55);z-index:-1;
+  opacity:0;transition:opacity .3s;pointer-events:none}
+body > .msheet.open::before{opacity:1}
+body > .msheet.open{animation:mslide .4s cubic-bezier(.22,1,.36,1) both}
+@keyframes mslide{from{transform:translateX(100%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){body > .msheet.open{animation:none}}
