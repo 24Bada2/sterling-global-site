@@ -282,6 +282,22 @@
     Object.keys(EXTRA[l]).forEach(function (k) { T[l][k] = EXTRA[l][k]; });
   });
 
+  
+  var EXTRA2 = {
+    en: { 'f5.t': 'Leverage up to 1:500', 'f5.b': 'Amplify your edge responsibly with built-in stop loss and margin guards.' },
+    es: { 'f5.t': 'Apalancamiento hasta 1:500', 'f5.b': 'Amplíe su ventaja con responsabilidad gracias al stop loss integrado y a los controles de margen.' },
+    fr: { 'f5.t': "Effet de levier jusqu'à 1:500", 'f5.b': "Amplifiez votre avantage de manière responsable grâce au stop loss intégré et aux garde-fous de marge." },
+    pt: { 'f5.t': 'Alavancagem até 1:500', 'f5.b': 'Amplie a sua vantagem com responsabilidade, com stop loss integrado e proteções de margem.' },
+    de: { 'f5.t': 'Hebel bis zu 1:500', 'f5.b': 'Erweitern Sie Ihren Vorteil verantwortungsvoll mit integriertem Stop-Loss und Margin-Schutz.' },
+    ar: { 'f5.t': 'رافعة مالية حتى 1:500', 'f5.b': 'عزّز ميزتك بمسؤولية مع وقف الخسارة المدمج وحماية الهامش.' },
+    hi: { 'f5.t': '1:500 तक लीवरेज', 'f5.b': 'बिल्ट-इन स्टॉप लॉस और मार्जिन गार्ड के साथ ज़िम्मेदारी से अपनी बढ़त बढ़ाएँ।' },
+    zh: { 'f5.t': '杠杆高达 1:500', 'f5.b': '内置止损与保证金保护，负责任地放大您的优势。' },
+    ro: { 'f5.t': 'Levier până la 1:500', 'f5.b': 'Amplificați-vă avantajul în mod responsabil cu stop loss integrat și protecții de marjă.' }
+  };
+  Object.keys(EXTRA2).forEach(function (l) {
+    if (T[l]) Object.keys(EXTRA2[l]).forEach(function (k) { T[l][k] = EXTRA2[l][k]; });
+  });
+
   var NAMES = { ro:'Română', en:'English', es:'Español', fr:'Français', pt:'Português', de:'Deutsch', ar:'العربية', hi:'हिन्दी', zh:'中文' };
 
   function detect() {
