@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sterling Global — Trade forex, crypto &amp; stocks in one platform</title>
 <meta name="description" content="Trade forex, crypto and stocks in one platform. Global currencies, digital assets, equities and pre-IPO access through a single account.">
-<link rel="icon" href="assets/logo-64.png?v=49">
-<link rel="stylesheet" href="styles.css?v=49">
-<link rel="stylesheet" href="landing.css?v=49">
+<link rel="icon" href="assets/logo-64.png?v=51">
+<link rel="stylesheet" href="styles.css?v=51">
+<link rel="stylesheet" href="landing.css?v=51">
 </head>
 <body>
 
 <header class="hd" id="hd">
   <div class="shell hd-in">
     <a class="brand" href="index.html" aria-label="Sterling Global home">
-      <img src="assets/logo.png?v=49" alt="" width="30" height="30">
+      <img src="assets/logo.png?v=51" alt="" width="30" height="30">
       <span>Sterling Global</span>
     </a>
     <nav class="hd-nav">
@@ -192,7 +192,7 @@
   <div class="shell">
     <div class="ft-grid">
       <div>
-        <a class="brand" href="index.html"><img src="assets/logo.png?v=49" alt="" width="28" height="28"><span>Sterling Global</span></a>
+        <a class="brand" href="index.html"><img src="assets/logo.png?v=51" alt="" width="28" height="28"><span>Sterling Global</span></a>
         <p class="about">A multi-asset trading platform for currencies, crypto, equities, metals and indices, funded in Bitcoin.</p>
       </div>
       <div><h4>Platform</h4><a href="#markets">Markets</a><a href="#operations">Operations</a></div>
@@ -203,7 +203,7 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=49"></script>
+<script src="i18n.js?v=51"></script>
 <script>
 (function(){
   var hd = document.getElementById('hd');
@@ -319,7 +319,7 @@
   if(!s||!old) return;
   var b=old;
   var x=document.getElementById('msheet-x');
-  function open(){s.classList.add('open');s.setAttribute('aria-hidden','false');b.setAttribute('aria-expanded','true');document.documentElement.style.overflow='hidden';}
+  function open(){s.classList.add('open');s.setAttribute('aria-hidden','false');b.setAttribute('aria-expanded','true');s.style.position='fixed';s.style.top='0';s.style.left='0';s.style.right='0';s.style.bottom='0';s.style.width='100vw';s.style.maxWidth='100vw';s.style.height='100dvh';s.style.maxHeight='100dvh';s.style.margin='0';s.style.borderRadius='0';s.style.transform='none';s.style.visibility='visible';document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden';}
   function close(){s.classList.remove('open');s.setAttribute('aria-hidden','true');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow='';}
   b.addEventListener('click',open);
   if(x) x.addEventListener('click',close);

@@ -485,3 +485,13 @@ body > .msheet{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-
 body > .msheet .msheet-body{min-height:0}
 body > .msheet{transform:translateY(100%)}
 body > .msheet.open{transform:none!important;visibility:visible!important}
+/* the sheet must always cover the visual viewport, whatever the page does */
+body > .msheet{position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:0!important;
+  width:100vw!important;max-width:100vw!important;height:100dvh!important;max-height:100dvh!important;
+  margin:0!important;border-radius:0!important;background:#0B0D12!important}
+body > .msheet .msheet-top,body > .msheet .msheet-cta{padding-left:20px;padding-right:20px}
+/* slide in by animation so the resting state is always full screen */
+body > .msheet{transform:none!important}
+body > .msheet.open{animation:mslide .42s cubic-bezier(.22,1,.36,1) both}
+@keyframes mslide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){body > .msheet.open{animation:none}}
