@@ -495,3 +495,21 @@ body > .msheet{transform:none!important}
 body > .msheet.open{animation:mslide .42s cubic-bezier(.22,1,.36,1) both}
 @keyframes mslide{from{transform:translateY(100%)}to{transform:translateY(0)}}
 @media (prefers-reduced-motion:reduce){body > .msheet.open{animation:none}}
+
+/* menu sheet, rebuilt to the reference */
+body > .msheet{padding:calc(18px + env(safe-area-inset-top)) 0 calc(20px + env(safe-area-inset-bottom))}
+body > .msheet .msheet-top{padding:0 18px 18px;border-bottom:1px solid #1B2029;align-items:center}
+body > .msheet .brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+body > .msheet .brand img{height:26px;width:auto}
+body > .msheet .brand span{font-size:.92rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#F3F5F8}
+body > .msheet .msheet-x{width:44px;height:44px;border:0;background:transparent;border-radius:0;display:grid;place-items:center;cursor:pointer}
+body > .msheet .msheet-x svg{width:22px;height:22px;stroke:#F3F5F8;stroke-width:2;fill:none;stroke-linecap:round}
+body > .msheet .msheet-body{padding:6px 10px 0}
+body > .msheet .msheet-body a{padding:14px 12px;border-radius:10px;font-size:1.02rem;color:#E9EDF2;gap:15px}
+body > .msheet .msheet-body a:active{background:rgba(255,255,255,.06)}
+body > .msheet .msheet-body svg{width:20px;height:20px;stroke:#8C98A8;stroke-width:1.8;fill:none;flex:0 0 20px}
+body > .msheet .msheet-h{margin:22px 12px 8px;font-size:.66rem;letter-spacing:.18em;color:#6E7A8A;font-weight:600}
+body > .msheet .msheet-cta{padding:16px 18px 0;gap:10px;border-top:1px solid #1B2029}
+body > .msheet .msheet-cta .btn{width:100%;justify-content:center;height:48px;border-radius:12px;font-weight:600;font-size:.95rem}
+body > .msheet .msheet-cta .btn-ghost{background:transparent;border:1px solid #2A303C;color:#F3F5F8}
+body > .msheet .msheet-cta .btn-red{background:#E23A46;border:1px solid #E23A46;color:#fff}
