@@ -421,3 +421,11 @@ html[dir="rtl"] body{text-align:right}
 
 /* equal card heights: the body absorbs the longest copy */
 @media (min-width:901px){ .feature-card .fc-body{min-height:121px} }
+
+/* the closing buttons sit centred, not pinned left */
+.pair-cta{display:flex;justify-content:center}
+.pair-cta .hero-cta{justify-content:center;margin:0;flex-wrap:wrap}
+.all-block{margin-left:auto;margin-right:auto}
+.all-block .all-h2{margin-left:auto;margin-right:auto;max-width:24ch;text-align:center}
+.all-block .lede{margin-left:auto;margin-right:auto;text-align:center}
+.all-block .pill{margin-left:auto;margin-right:auto}
