@@ -404,3 +404,9 @@ html[dir="rtl"] body{text-align:right}
 .fc-ph{aspect-ratio:16/10;display:grid;place-items:center;border-bottom:1px solid var(--line);
   background:radial-gradient(120% 120% at 30% 0%,rgba(255,51,85,.08),transparent 60%),linear-gradient(180deg,#151A23,#0F131A);
   color:#5A6675;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase}
+
+/* Major pairs now lives in the same card as the chart, like the feature cards */
+.forex-card{margin-top:0}
+.forex-card img{aspect-ratio:21/9;object-position:50% 45%}
+.forex-card .fc-body{padding:24px}
+@media (max-width:900px){ .forex-card img{aspect-ratio:3/2} }
