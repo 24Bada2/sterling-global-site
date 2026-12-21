@@ -384,3 +384,17 @@ body{background:#0B0D12}
 
 /* images in a column flex card must not fall back to intrinsic height */
 .feature-card img{height:auto;flex:0 0 auto;min-height:0}
+
+/* language switcher */
+.lang{position:relative;flex:0 0 auto;border-right:1px solid var(--line);background:rgba(11,13,18,.98);z-index:4}
+.lang button{display:inline-flex;align-items:center;gap:7px;padding:13px 14px;background:none;border:0;cursor:pointer;
+  font:600 .72rem/1 var(--mono,monospace);letter-spacing:.1em;color:#C6D4E2}
+.lang button:hover{color:#fff}
+.lang .caret{width:0;height:0;border-left:3px solid transparent;border-right:3px solid transparent;border-bottom:4px solid currentColor;display:block}
+#langMenu{position:absolute;top:100%;left:0;margin:0;padding:6px;list-style:none;min-width:170px;
+  background:#11141B;border:1px solid var(--line-2);border-radius:12px;box-shadow:0 22px 50px rgba(0,0,0,.6);z-index:80}
+#langMenu li{padding:9px 12px;border-radius:8px;font-size:.85rem;color:var(--dim);cursor:pointer;white-space:nowrap}
+#langMenu li:hover,#langMenu li[aria-selected="true"]{background:#1B2130;color:#fff}
+html[dir="rtl"] .lang{border-right:0;border-left:1px solid var(--line)}
+html[dir="rtl"] #langMenu{left:auto;right:0}
+html[dir="rtl"] body{text-align:right}
